@@ -2,7 +2,7 @@
 
 **Summary**: Euler introduces the two ways to compare unequal quantities — by difference (arithmetical ratio) and by quotient (geometrical ratio) — and derives the three-way relationship among a greater number, a lesser number, and their difference.
 
-**Sources**: chapter-1.3.1.pdf
+**Sources**: chapter-1.3.1
 
 **Last updated**: 2026-04-30
 

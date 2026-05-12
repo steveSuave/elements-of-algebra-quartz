@@ -2,7 +2,7 @@
 
 **Summary**: Defines geometrical progressions, derives the general sum formula, and extends it to infinite decreasing and alternating-sign progressions.
 
-**Sources**: raw/chapter-1.3.11.pdf
+**Sources**: chapter-1.3.11
 
 **Last updated**: 2026-05-02
 

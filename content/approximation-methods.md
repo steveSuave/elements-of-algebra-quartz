@@ -2,7 +2,7 @@
 
 **Summary**: Two iterative methods for finding roots numerically when no exact algebraic formula is available: a Newton-like linearization (Method 1) and a recurrence-series ratio method (Method 2), both described by Euler in Chapter XVI.
 
-**Sources**: raw/chapter-1.4.16.pdf, additions-1.pdf
+**Sources**: chapter-1.4.16, additions-1
 
 **Last updated**: 2026-05-10
 
@@ -10,7 +10,7 @@
 
 ## Context
 
-When equations exceed degree 4, or when the roots of lower-degree equations are irrational, exact algebraic solutions may be unwieldy or non-existent (source: chapter-1.4.16.pdf, §784). Approximation gives a sequence of rational numbers converging to a root.
+When equations exceed degree 4, or when the roots of lower-degree equations are irrational, exact algebraic solutions may be unwieldy or non-existent (source: chapter-1.4.16, §784). Approximation gives a sequence of rational numbers converging to a root.
 
 ## Method 1: Newton-like Linearization
 

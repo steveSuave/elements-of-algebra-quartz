@@ -2,7 +2,7 @@
 
 **Summary**: Investigates when the binary quadratic form $ax^2+bxy+cy^2$ admits multiple integer factorizations. Three cases by the sign and squareness of the discriminant $b^2-4ac$. The middle term is removed by $x=(z-by)/(2a)$, reducing to $ax^2+cy^2$. Imaginary factorizations $(x+y\sqrt{-c})(x-y\sqrt{-c})$ produce the **Brahmagupta-Fibonacci identity** $(p^2+cq^2)(r^2+cs^2)=x^2+cy^2$, which generates compound factorizations and explains why some primes split as sums of squares. Concludes with proto-genus theory: the forms $2x^2+3y^2$ and $x^2+6y^2$ multiply by the rule $\mathrm{I}\times\mathrm{I}=\mathrm{II},\;\mathrm{I}\times\mathrm{II}=\mathrm{I},\;\mathrm{II}\times\mathrm{II}=\mathrm{II}$.
 
-**Sources**: chapter-2.0.11.pdf
+**Sources**: chapter-2.0.11
 
 **Last updated**: 2026-05-09
 

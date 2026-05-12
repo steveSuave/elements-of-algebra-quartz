@@ -2,7 +2,7 @@
 
 **Summary**: Presents the Euclidean algorithm for finding the GCD of two integers, works through several examples, and gives a full proof of correctness based on the invariance of the GCD under subtraction.
 
-**Sources**: chapter-1.3.7.pdf
+**Sources**: chapter-1.3.7
 
 **Last updated**: 2026-05-01
 

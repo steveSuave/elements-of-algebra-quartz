@@ -2,7 +2,7 @@
 
 **Summary**: Introduces indeterminate analysis — the branch of algebra for finding integer solutions when there are fewer equations than unknowns — and develops a complete method for solving linear Diophantine equations $ax + by = c$.
 
-**Sources**: chapter-2.0.1.pdf
+**Sources**: chapter-2.0.1
 
 **Last updated**: 2026-05-08
 
@@ -10,11 +10,11 @@
 
 ## Indeterminate Questions
 
-When a problem furnishes fewer equations than unknowns, some quantities must remain free parameters; such problems are called **indeterminate**. The restriction that solutions must be **integer and positive** (or at least rational) sharply limits the number of valid answers — sometimes finitely many, sometimes infinitely many, sometimes none. (source: chapter-2.0.1.pdf, §1–2)
+When a problem furnishes fewer equations than unknowns, some quantities must remain free parameters; such problems are called **indeterminate**. The restriction that solutions must be **integer and positive** (or at least rational) sharply limits the number of valid answers — sometimes finitely many, sometimes infinitely many, sometimes none. (source: chapter-2.0.1, §1–2)
 
 ## Basic Method: Iterative Reduction
 
-Given one equation in two unknowns, isolate one variable and repeatedly extract the integer part of each resulting fraction. Each step introduces a new auxiliary variable. The process terminates when a variable appears without a fractional remainder, at which point it can be chosen freely and all earlier variables determined by back-substitution. (source: chapter-2.0.1.pdf, §4–9)
+Given one equation in two unknowns, isolate one variable and repeatedly extract the integer part of each resulting fraction. Each step introduces a new auxiliary variable. The process terminates when a variable appears without a fractional remainder, at which point it can be chosen freely and all earlier variables determined by back-substitution. (source: chapter-2.0.1, §4–9)
 
 **Example** (§4): Divide 25 into two parts, one divisible by 2 and the other by 3.
 
@@ -22,13 +22,13 @@ Set $2x + 3y = 25$. Then $x = \frac{25 - 3y}{2} = 12 - y + \frac{1-y}{2}$. For i
 
 ## Remainder Problems (Congruence Problems)
 
-When each part must leave a given remainder upon division, represent the parts as $md + r$. This converts the problem to the same iterative technique. (source: chapter-2.0.1.pdf, §6–9)
+When each part must leave a given remainder upon division, represent the parts as $md + r$. This converts the problem to the same iterative technique. (source: chapter-2.0.1, §6–9)
 
 **Example** (§6): Divide 100 into two parts such that the first leaves remainder 2 when divided by 5, and the second leaves remainder 4 when divided by 7. Write $5x+2$ and $7y+4$; then $5x + 7y = 94$ and proceed by reduction.
 
 ## Euclidean-Algorithm Table (Articles 17–19)
 
-Euler observes that the successive quotients produced by the iterative reduction are exactly the quotients of the [[ch1.3.7-greatest-common-divisor|Euclidean algorithm]] applied to the two coefficients $a$ and $b$ of $bp = aq + n$. This means the algebraic reduction can be bypassed entirely: run the algorithm on $a$ and $b$, copy the quotients into a parallel column of recurrences for the unknowns, and the solution structure falls out immediately. (source: chapter-2.0.1.pdf, §17–19)
+Euler observes that the successive quotients produced by the iterative reduction are exactly the quotients of the [[ch1.3.7-greatest-common-divisor|Euclidean algorithm]] applied to the two coefficients $a$ and $b$ of $bp = aq + n$. This means the algebraic reduction can be bypassed entirely: run the algorithm on $a$ and $b$, copy the quotients into a parallel column of recurrences for the unknowns, and the solution structure falls out immediately. (source: chapter-2.0.1, §17–19)
 
 ### Two-column table structure
 
@@ -65,13 +65,13 @@ In the final equation, attach $+n$ if the total number of rows is odd, $-n$ if e
 
 ## Simultaneous Congruences (Multi-Step Problems)
 
-To find $N$ satisfying several congruence conditions simultaneously (e.g. $N \equiv r_1 \pmod{m_1}$ and $N \equiv r_2 \pmod{m_2}$ and $N \equiv r_3 \pmod{m_3}$), solve the first two, obtain $N$ as a linear function of a free parameter, then impose the third condition to produce a new Diophantine equation, and repeat. The final solutions form an [[arithmetical-progressions|arithmetical progression]] whose common difference is the product of the moduli. (source: chapter-2.0.1.pdf, §20–21)
+To find $N$ satisfying several congruence conditions simultaneously (e.g. $N \equiv r_1 \pmod{m_1}$ and $N \equiv r_2 \pmod{m_2}$ and $N \equiv r_3 \pmod{m_3}$), solve the first two, obtain $N$ as a linear function of a free parameter, then impose the third condition to produce a new Diophantine equation, and repeat. The final solutions form an [[arithmetical-progressions|arithmetical progression]] whose common difference is the product of the moduli. (source: chapter-2.0.1, §20–21)
 
 **Example** (§21): Find $N$ with $N \equiv 3 \pmod{11}$, $N \equiv 5 \pmod{19}$, $N \equiv 10 \pmod{29}$. From the first two, $N = 209u + 157$; imposing the third gives $N = 6061t - 153458$, least positive value $N = 4128$.
 
 ## Impossibility Condition
 
-The equation $bp = aq + n$ is solvable in integers if and only if $\gcd(a,b)$ divides $n$. If $\gcd(a,b) \nmid n$, the iterative reduction produces a non-integer remainder, demonstrating impossibility. When $\gcd(a,b) \mid n$, one first divides through by the common divisor to reduce to the coprime case. (source: chapter-2.0.1.pdf, §22–23)
+The equation $bp = aq + n$ is solvable in integers if and only if $\gcd(a,b)$ divides $n$. If $\gcd(a,b) \nmid n$, the iterative reduction produces a non-integer remainder, demonstrating impossibility. When $\gcd(a,b) \mid n$, one first divides through by the common divisor to reduce to the coprime case. (source: chapter-2.0.1, §22–23)
 
 **Example** (§22–23): $9p = 15q + 2$ is impossible because $\gcd(9,15)=3$ does not divide 2. The reduction terminates with the irresolvable expression $r = 2s + \tfrac{2}{3}$.
 

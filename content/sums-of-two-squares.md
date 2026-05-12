@@ -2,7 +2,7 @@
 
 **Summary**: Numbers expressible as $x^2+y^2$ with integer $x,y$. Closed under multiplication via the [[brahmagupta-fibonacci-identity]]. **Fermat's two-square theorem** (asserted by Euler in §172, footnote 83): an odd prime $p$ is a sum of two squares iff $p \equiv 1 \pmod 4$. No number $\equiv 3\pmod 4$ is a sum of two squares.
 
-**Sources**: chapter-2.0.11.pdf, chapter-2.0.12.pdf, chapter-2.0.14.pdf
+**Sources**: chapter-2.0.11, chapter-2.0.12, chapter-2.0.14
 
 **Last updated**: 2026-05-09
 

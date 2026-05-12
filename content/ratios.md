@@ -2,7 +2,7 @@
 
 **Summary**: Euler distinguishes two ways of comparing unequal quantities: the arithmetical ratio (difference) and the geometrical ratio (quotient), and notes that the names are conventional rather than descriptive.
 
-**Sources**: chapter-1.3.1.pdf, chapter-1.3.6.pdf
+**Sources**: chapter-1.3.1, chapter-1.3.6
 
 **Last updated**: 2026-05-01
 

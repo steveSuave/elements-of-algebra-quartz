@@ -2,7 +2,7 @@
 
 **Summary**: Defines the geometrical ratio of two numbers as their quotient; introduces antecedent/consequent notation, the colon symbol, a taxonomy of ratio types, and the scaling invariance of ratios; motivates reduction to lowest terms via the GCD.
 
-**Sources**: chapter-1.3.6.pdf
+**Sources**: chapter-1.3.6
 
 **Last updated**: 2026-05-01
 

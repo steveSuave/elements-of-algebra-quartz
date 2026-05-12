@@ -2,7 +2,7 @@
 
 **Summary**: Bombelli's method reduces any quartic to a cubic by writing the quartic as a difference of two squares. One root of the auxiliary cubic then yields the four roots of the quartic via two quadratics.
 
-**Sources**: raw/chapter-1.4.14.pdf
+**Sources**: chapter-1.4.14
 
 **Last updated**: 2026-05-03
 

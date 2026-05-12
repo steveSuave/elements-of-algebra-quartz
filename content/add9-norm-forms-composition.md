@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange shows that for each algebraic equation $s^n - as^{n-1} + \cdots = 0$ with roots $\alpha,\beta,\ldots$, the symmetric *norm form* $\prod_i (x + \alpha_i y + \alpha_i^2 z + \cdots)$ is multiplicatively closed: products and powers of two such forms are again of the same shape. This anticipates Gauss's composition of binary quadratic forms and the modern theory of norm forms of number fields.
 
-**Sources**: additions-9.pdf (Articles 88–94).
+**Sources**: additions-9 (Articles 88–94).
 
 **Last updated**: 2026-05-10.
 

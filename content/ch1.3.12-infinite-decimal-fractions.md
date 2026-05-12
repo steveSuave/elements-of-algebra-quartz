@@ -2,7 +2,7 @@
 
 **Summary**: Shows how to convert any vulgar fraction to a decimal by long division, explains why some decimals terminate and others repeat indefinitely, and gives a systematic method to convert any repeating decimal back to a vulgar fraction.
 
-**Sources**: raw/chapter-1.3.12.pdf
+**Sources**: chapter-1.3.12
 
 **Last updated**: 2026-05-02
 

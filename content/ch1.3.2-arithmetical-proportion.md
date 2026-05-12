@@ -2,7 +2,7 @@
 
 **Summary**: Euler defines an arithmetical proportion as the equality of two arithmetical ratios (differences), identifies its key property — sum of means equals sum of extremes — and introduces continued arithmetical proportions (arithmetical progressions).
 
-**Sources**: chapter-1.3.2.pdf
+**Sources**: chapter-1.3.2
 
 **Last updated**: 2026-04-30
 

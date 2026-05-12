@@ -2,7 +2,7 @@
 
 **Summary**: The case $n=4$ of Fermat's Last Theorem: $x^4+y^4=z^4$ has no nontrivial integer solutions. Stronger statement: $x^4+y^4=z^2$ already has none (so $z^4$ — being a special square — is even more restricted). This is the only exponent Fermat himself proved (in marginal notes on Diophantus); Euler reproduces and amplifies the proof in [[ch2.0.13-impossibility-biquadrate-sums]] using **infinite descent**.
 
-**Sources**: chapter-2.0.13.pdf
+**Sources**: chapter-2.0.13
 
 **Last updated**: 2026-05-09
 

@@ -2,7 +2,7 @@
 
 **Summary**: A compound relation is formed by multiplying two or more geometrical ratios (antecedents by antecedents, consequents by consequents); duplicate and triplicate ratios (squares and cubes) arise when equal ratios are compounded, and appear in the geometry of areas, volumes, and physical laws.
 
-**Sources**: chapter-1.3.10.pdf
+**Sources**: chapter-1.3.10
 
 **Last updated**: 2026-05-01
 

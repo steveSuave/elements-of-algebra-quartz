@@ -2,7 +2,7 @@
 
 **Summary**: The branch of algebra that studies equations with fewer equations than unknowns, seeking solutions restricted to integer (or rational) values; the restriction to integers typically limits the solution set to finitely many or to an arithmetic progression.
 
-**Sources**: chapter-2.0.1.pdf, chapter-2.0.2.pdf, chapter-2.0.3.pdf, chapter-2.0.4.pdf, chapter-2.0.5.pdf, chapter-2.0.6.pdf, chapter-2.0.7.pdf, chapter-2.0.8.pdf, chapter-2.0.9.pdf, chapter-2.0.10.pdf, chapter-2.0.11.pdf, chapter-2.0.12.pdf, chapter-2.0.13.pdf, chapter-2.0.14.pdf, chapter-2.0.15.pdf, additions-3.pdf, additions-4.pdf, additions-5.pdf, additions-6.pdf
+**Sources**: chapter-2.0.1, chapter-2.0.2, chapter-2.0.3, chapter-2.0.4, chapter-2.0.5, chapter-2.0.6, chapter-2.0.7, chapter-2.0.8, chapter-2.0.9, chapter-2.0.10, chapter-2.0.11, chapter-2.0.12, chapter-2.0.13, chapter-2.0.14, chapter-2.0.15, additions-3, additions-4, additions-5, additions-6
 
 **Last updated**: 2026-05-10
 
@@ -10,7 +10,7 @@
 
 ## Definition
 
-A question is **indeterminate** when it does not furnish as many equations as there are unknown quantities to be determined; some unknowns then remain free. In pure algebra this freedom yields infinitely many solutions over the reals, but annexing the condition that all values must be **integer and positive** (or at least rational) drastically reduces the solution count. (source: chapter-2.0.1.pdf, §1–2)
+A question is **indeterminate** when it does not furnish as many equations as there are unknown quantities to be determined; some unknowns then remain free. In pure algebra this freedom yields infinitely many solutions over the reals, but annexing the condition that all values must be **integer and positive** (or at least rational) drastically reduces the solution count. (source: chapter-2.0.1, §1–2)
 
 ## Scope and Difficulty
 
@@ -18,7 +18,7 @@ A question is **indeterminate** when it does not furnish as many equations as th
 - Sometimes infinitely many exist but are not easily enumerated.
 - Sometimes no integer solution exists at all.
 
-Because of this variability, Euler notes that the subject "frequently requires artifices entirely appropriate to it, which are of great service in exercising the judgment of beginners." (source: chapter-2.0.1.pdf, §2)
+Because of this variability, Euler notes that the subject "frequently requires artifices entirely appropriate to it, which are of great service in exercising the judgment of beginners." (source: chapter-2.0.1, §2)
 
 ## Main Problem Classes (Euler's Part II)
 
@@ -53,11 +53,11 @@ Lagrange's *Additions* extend the apparatus with general algorithms that subsume
 
 ## Impossibility
 
-For $bp = aq + n$ to be solvable in integers, $\gcd(a,b)$ must divide $n$. If not, the iterative reduction produces a permanent non-integer, proving impossibility. (source: chapter-2.0.1.pdf, §22–23)
+For $bp = aq + n$ to be solvable in integers, $\gcd(a,b)$ must divide $n$. If not, the iterative reduction produces a permanent non-integer, proving impossibility. (source: chapter-2.0.1, §22–23)
 
 ## Solution Structure
 
-When solutions exist and are infinite in number, they form an [[arithmetical-progressions|arithmetical progression]]: if $N_0$ is one solution to $ax - by = c$, all solutions are $N_0 + k \cdot ab/\gcd(a,b)$ for $k \in \mathbb{Z}$. The common difference equals the product of the (reduced) moduli. (source: chapter-2.0.1.pdf, §13)
+When solutions exist and are infinite in number, they form an [[arithmetical-progressions|arithmetical progression]]: if $N_0$ is one solution to $ax - by = c$, all solutions are $N_0 + k \cdot ab/\gcd(a,b)$ for $k \in \mathbb{Z}$. The common difference equals the product of the (reduced) moduli. (source: chapter-2.0.1, §13)
 
 ## Related pages
 

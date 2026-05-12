@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange's third Addition gives a clean, continued-fraction-based algorithm for solving $ax - by = c$ in integers: from one solution $(\alpha, \beta)$ all others are $(\alpha + mb', \beta + ma')$, and the seed solution comes from the second-to-last convergent of $b/a$. Lagrange acknowledges Bachet de Méziriac (1612/1624) as the first to solve this problem.
 
-**Sources**: additions-3.pdf
+**Sources**: additions-3
 
 **Last updated**: 2026-05-10
 

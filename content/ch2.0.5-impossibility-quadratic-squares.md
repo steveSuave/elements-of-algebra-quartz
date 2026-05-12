@@ -2,7 +2,7 @@
 
 **Summary**: Uses residue-class analysis modulo 3, 4, 5, and 7 to identify infinite families of two-term formulas $at^2 + bu^2$ that can never be perfect squares, providing a practical impossibility test before attempting Diophantine solutions.
 
-**Sources**: chapter-2.0.5.pdf
+**Sources**: chapter-2.0.5
 
 **Last updated**: 2026-05-08
 

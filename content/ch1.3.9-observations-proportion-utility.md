@@ -2,7 +2,7 @@
 
 **Summary**: Applies the Rule of Three to practical problems of currency conversion, introduces the Rule of Reduction (Double Rule of Three) for multi-step chain proportions, and illustrates the method with extended examples involving several European currencies.
 
-**Sources**: chapter-1.3.9.pdf
+**Sources**: chapter-1.3.9
 
 **Last updated**: 2026-05-01
 

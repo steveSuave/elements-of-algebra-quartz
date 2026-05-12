@@ -2,7 +2,7 @@
 
 **Summary**: Develops a rule for extracting the square root of a binomial surd $a \pm \sqrt{b}$ by setting up a system in $x,y$ and solving it; applies the method to real, imaginary, and quartic-equation contexts.
 
-**Sources**: raw/chapter-1.4.8.pdf
+**Sources**: chapter-1.4.8
 
 **Last updated**: 2026-05-03
 
@@ -10,7 +10,7 @@
 
 ## What is a binomial (in this context)?
 
-A **binomial** here means a two-term expression in which at least one term involves a square root, for example $3 + \sqrt{5}$, $\sqrt{8} + \sqrt{3}$, or $3 - \sqrt{5}$ (source: chapter-1.4.8.pdf, §669). Such quantities arise naturally when solving quadratics: e.g. $x^2 = 6x - 4$ gives $x = 3 + \sqrt{5}$.
+A **binomial** here means a two-term expression in which at least one term involves a square root, for example $3 + \sqrt{5}$, $\sqrt{8} + \sqrt{3}$, or $3 - \sqrt{5}$ (source: chapter-1.4.8, §669). Such quantities arise naturally when solving quadratics: e.g. $x^2 = 6x - 4$ gives $x = 3 + \sqrt{5}$.
 
 ## Squaring a binomial — motivation
 

@@ -2,7 +2,7 @@
 
 **Summary**: Euler derives the theory of polygonal numbers — triangular, square, pentagonal, hexagonal, and beyond — as partial sums of arithmetical progressions starting at 1, culminating in a single general formula for any $m$-gonal number.
 
-**Sources**: chapter-1.3.5.pdf
+**Sources**: chapter-1.3.5
 
 **Last updated**: 2026-04-30
 

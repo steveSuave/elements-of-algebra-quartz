@@ -1,8 +1,8 @@
 # Imaginary Numbers
 
-**Summary**: Imaginary numbers arise in Euler's account as even roots of negative quantities, especially square roots of negative numbers, and serve as algebraic markers of impossible real solutions. (source: chapter-1.1.13.pdf, source: chapter-1.1.18.pdf, source: chapter-1.1.21.pdf)
+**Summary**: Imaginary numbers arise in Euler's account as even roots of negative quantities, especially square roots of negative numbers, and serve as algebraic markers of impossible real solutions. (source: chapter-1.1.13, source: chapter-1.1.18, source: chapter-1.1.21)
 
-**Sources**: chapter-1.1.13.pdf, chapter-1.1.18.pdf, chapter-1.1.21.pdf, chapter-1.4.10.pdf, chapter-2.0.11.pdf, chapter-2.0.12.pdf
+**Sources**: chapter-1.1.13, chapter-1.1.18, chapter-1.1.21, chapter-1.4.10, chapter-2.0.11, chapter-2.0.12
 
 **Last updated**: 2026-05-09
 
@@ -10,29 +10,29 @@
 
 ## Origin
 
-No real number squares to a negative quantity, so expressions like \(\sqrt{-1}\), \(\sqrt{-2}\), and \(\sqrt{-4}\) are called imaginary or impossible quantities. (source: chapter-1.1.13.pdf)
+No real number squares to a negative quantity, so expressions like \(\sqrt{-1}\), \(\sqrt{-2}\), and \(\sqrt{-4}\) are called imaginary or impossible quantities. (source: chapter-1.1.13)
 
-More generally, Euler says that even roots of negative numbers are imaginary, while odd roots of negative numbers remain real and negative. (source: chapter-1.1.18.pdf)
+More generally, Euler says that even roots of negative numbers are imaginary, while odd roots of negative numbers remain real and negative. (source: chapter-1.1.18)
 
 ## Reduction to \(\sqrt{-1}\)
 
 Euler reduces any square root of a negative quantity to a real factor times \(\sqrt{-1}\):
 $$\sqrt{-a} = \sqrt{a}\sqrt{-1}.$$ 
-(source: chapter-1.1.13.pdf)
+(source: chapter-1.1.13)
 
 ## Arithmetic Role
 
-Imaginary quantities can still be manipulated algebraically. Two imaginary factors may give a real product, but a real factor times an imaginary one remains imaginary. (source: chapter-1.1.13.pdf)
+Imaginary quantities can still be manipulated algebraically. Two imaginary factors may give a real product, but a real factor times an imaginary one remains imaginary. (source: chapter-1.1.13)
 
-Euler also remarks that logarithms of negative numbers are impossible and therefore belong to the same class. (source: chapter-1.1.21.pdf)
+Euler also remarks that logarithms of negative numbers are impossible and therefore belong to the same class. (source: chapter-1.1.21)
 
 ## Interpretive Use
 
-When an algebraic problem leads to imaginary answers, Euler treats that as evidence that the requested real solution is impossible. (source: chapter-1.1.13.pdf)
+When an algebraic problem leads to imaginary answers, Euler treats that as evidence that the requested real solution is impossible. (source: chapter-1.1.13)
 
 ## Cubic roots and imaginary values
 
-Euler notes that every cube root has **three** values: one real and two imaginary. For $c = \sqrt[3]{a}$, the other two cube roots are $\frac{-1 \pm \sqrt{-3}}{2} \cdot c$ (source: chapter-1.4.10.pdf, §713). More generally, an $n$th root has $n$ values total. In ordinary calculation only the real value is used; the imaginary ones are noted for completeness.
+Euler notes that every cube root has **three** values: one real and two imaginary. For $c = \sqrt[3]{a}$, the other two cube roots are $\frac{-1 \pm \sqrt{-3}}{2} \cdot c$ (source: chapter-1.4.10, §713). More generally, an $n$th root has $n$ values total. In ordinary calculation only the real value is used; the imaginary ones are noted for completeness.
 
 This generalises the earlier observation that square roots have two values (one real, one with $\sqrt{-1}$) to the cubic case. See [[cubic-equations]] and [[ch1.4.10-pure-cubic-equations]].
 

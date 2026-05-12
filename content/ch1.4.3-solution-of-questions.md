@@ -2,7 +2,7 @@
 
 **Summary**: Twenty-one fully worked word problems illustrate the equation-setup method: partitioning sums, inheritance with chained conditions, arithmetic progressions, trade and pricing, the identical equation, and the elegant "tenth-part" inheritance problem.
 
-**Sources**: raw/chapter-1.4.3.pdf
+**Sources**: chapter-1.4.3
 
 **Last updated**: 2026-05-03
 

@@ -2,7 +2,7 @@
 
 **Summary**: A sequence in which each term is a constant multiple of the previous term; includes the sum formulas for finite progressions and infinite decreasing progressions.
 
-**Sources**: raw/chapter-1.3.11.pdf
+**Sources**: chapter-1.3.11
 
 **Last updated**: 2026-05-02
 

@@ -2,7 +2,7 @@
 
 **Summary**: The technique of eliminating radicals from a denominator by multiplying numerator and denominator by a conjugate expression, introduced by Euler in the context of dividing irrational quantities.
 
-**Sources**: chapter-1.2.8.pdf, chapter-2.0.4.pdf, chapter-2.0.8.pdf, chapter-2.0.9.pdf, chapter-2.0.10.pdf, additions-5.pdf
+**Sources**: chapter-1.2.8, chapter-2.0.4, chapter-2.0.8, chapter-2.0.9, chapter-2.0.10, additions-5
 
 **Last updated**: 2026-05-10
 
@@ -10,7 +10,7 @@
 
 ## The Conjugate Trick
 
-If the denominator is $a + \sqrt{b}$, multiplying top and bottom by $a - \sqrt{b}$ produces the rational denominator $a^2 - b$ (§330): (source: chapter-1.2.8.pdf)
+If the denominator is $a + \sqrt{b}$, multiplying top and bottom by $a - \sqrt{b}$ produces the rational denominator $a^2 - b$ (§330): (source: chapter-1.2.8)
 
 $$
 \frac{p}{a + \sqrt{b}} = \frac{p(a - \sqrt{b})}{a^2 - b}.
@@ -20,7 +20,7 @@ The conjugate and original expression are a matched pair: their product is alway
 
 ## Examples
 
-From §330–331: (source: chapter-1.2.8.pdf)
+From §330–331: (source: chapter-1.2.8)
 
 | Original | Multiply by | Result |
 |----------|-------------|--------|
@@ -31,7 +31,7 @@ From §330–331: (source: chapter-1.2.8.pdf)
 
 ## Multi-Radical Denominators
 
-When the denominator contains several distinct radicals, Euler eliminates them **one at a time** (§332). For example: (source: chapter-1.2.8.pdf)
+When the denominator contains several distinct radicals, Euler eliminates them **one at a time** (§332). For example: (source: chapter-1.2.8)
 
 $$
 \frac{1}{\sqrt{10}-\sqrt{2}-\sqrt{3}}
@@ -43,7 +43,7 @@ $$
 
 ## Relation to Algebraic Identities
 
-The conjugate technique rests on the difference-of-squares identity: (source: chapter-1.2.8.pdf)
+The conjugate technique rests on the difference-of-squares identity: (source: chapter-1.2.8)
 
 $$
 (a+\sqrt{b})(a-\sqrt{b}) = a^2 - b.
@@ -53,7 +53,7 @@ The same identity from [[algebraic-identities]] that Euler derived in Chapter 1.
 
 ## Rationalizing $\sqrt{a+bx+cx^2}$ (Part II, Chapter 4)
 
-A deeper use of rationalization is to find rational values of $x$ making $a+bx+cx^2$ a perfect square, so that $\sqrt{a+bx+cx^2}$ becomes rational. Euler develops four rules (source: chapter-2.0.4.pdf):
+A deeper use of rationalization is to find rational values of $x$ making $a+bx+cx^2$ a perfect square, so that $\sqrt{a+bx+cx^2}$ becomes rational. Euler develops four rules (source: chapter-2.0.4):
 
 | Rule | Condition | Ansatz |
 |------|-----------|--------|

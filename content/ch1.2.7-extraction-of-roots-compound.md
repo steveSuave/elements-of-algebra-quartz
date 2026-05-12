@@ -2,7 +2,7 @@
 
 **Summary**: Euler develops a systematic algorithm for extracting square roots of compound algebraic expressions and numbers, analogous to long division, and introduces radical notation for non-perfect squares.
 
-**Sources**: chapter-1.2.7.pdf
+**Sources**: chapter-1.2.7
 
 **Last updated**: 2026-04-28
 
@@ -10,7 +10,7 @@
 
 ## The Algorithm
 
-The method exploits the factored form of the remainder when squaring $a + b$ (§317–320): (source: chapter-1.2.7.pdf)
+The method exploits the factored form of the remainder when squaring $a + b$ (§317–320): (source: chapter-1.2.7)
 
 $$
 a^2 + 2ab + b^2 - a^2 = 2ab + b^2 = (2a + b)\,b.
@@ -25,7 +25,7 @@ $$
 5. Complete the divisor to $2a + b$, confirm the remainder is zero.
 6. If a remainder persists, treat the two terms found so far as a single new "first part" and repeat.
 
-Euler shows the algorithm in tableau form (§321): (source: chapter-1.2.7.pdf)
+Euler shows the algorithm in tableau form (§321): (source: chapter-1.2.7)
 
 $$
 \sqrt{a^2 + 2ab + b^2} = a + b.
@@ -33,7 +33,7 @@ $$
 
 ## Two-Term Examples
 
-Worked examples from §322: (source: chapter-1.2.7.pdf)
+Worked examples from §322: (source: chapter-1.2.7)
 
 | Square | Root |
 |--------|------|
@@ -44,7 +44,7 @@ Worked examples from §322: (source: chapter-1.2.7.pdf)
 
 ## Three- and Four-Term Examples
 
-When a remainder is left after the first step, the algorithm continues (§323): (source: chapter-1.2.7.pdf)
+When a remainder is left after the first step, the algorithm continues (§323): (source: chapter-1.2.7)
 
 $$
 \sqrt{a^2 + 2ab - 2ac - 2bc + b^2 + c^2} = a + b - c,
@@ -54,7 +54,7 @@ $$
 \sqrt{a^4 + 2a^3 + 3a^2 + 2a + 1} = a^2 + a + 1.
 $$
 
-A notable six-term example: (source: chapter-1.2.7.pdf)
+A notable six-term example: (source: chapter-1.2.7)
 
 $$
 \sqrt{a^6 - 6a^5b + 15a^4b^2 - 20a^3b^3 + 15a^2b^4 - 6ab^5 + b^6} = a^3 - 3a^2b + 3ab^2 - b^3.
@@ -62,7 +62,7 @@ $$
 
 ## Numerical Square Root Extraction
 
-The same algorithm applies to integers, reproducing the standard arithmetic procedure (§324): (source: chapter-1.2.7.pdf)
+The same algorithm applies to integers, reproducing the standard arithmetic procedure (§324): (source: chapter-1.2.7)
 
 $$
 \sqrt{529} = 23,\quad \sqrt{2304} = 48,\quad \sqrt{15625} = 125,\quad \sqrt{998001} = 999.
@@ -70,7 +70,7 @@ $$
 
 ## Non-Perfect Squares and Radical Notation
 
-If a remainder persists after all digits are used, the number has no exact square root (§325). Euler uses the radical sign: (source: chapter-1.2.7.pdf)
+If a remainder persists after all digits are used, the number has no exact square root (§325). Euler uses the radical sign: (source: chapter-1.2.7)
 
 $$
 \sqrt{a^2 + b^2},\quad \sqrt{1 - x^2},

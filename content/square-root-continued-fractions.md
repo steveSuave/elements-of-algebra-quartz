@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange (Additions II, Art. 41, Scholium) reproduces Euler's table from the *New Commentaries of Petersburg* vol. XI, listing the eventually-periodic continued-fraction expansion of $\sqrt{N}$ for every non-square $N$ from 2 to 99. These expansions are useful for solving Pell-type equations $p^2 - Nq^2 = \pm 1$ since their convergents are exactly the candidate solutions.
 
-**Sources**: additions-2.pdf
+**Sources**: additions-2
 
 **Last updated**: 2026-05-10
 

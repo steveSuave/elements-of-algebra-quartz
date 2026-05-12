@@ -2,7 +2,7 @@
 
 **Summary**: A proof technique due to Fermat. To show that an equation has no positive-integer solution, assume one exists and construct a strictly smaller positive-integer solution from it. Iteration produces an infinite strictly decreasing sequence of positive integers, contradicting well-ordering. Used by Euler in [[ch2.0.13-impossibility-biquadrate-sums]] to prove $x^4 \pm y^4 \neq \square$, and by extension [[fermats-last-theorem-n4]].
 
-**Sources**: chapter-2.0.13.pdf, chapter-2.0.14.pdf, chapter-2.0.15.pdf
+**Sources**: chapter-2.0.13, chapter-2.0.14, chapter-2.0.15
 
 **Last updated**: 2026-05-09
 

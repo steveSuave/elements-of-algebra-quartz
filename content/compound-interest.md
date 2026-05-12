@@ -2,7 +2,7 @@
 
 **Summary**: The calculation of interest in which each year's interest is added to the principal before computing the next year's interest, leading to exponential growth described by a geometrical progression.
 
-**Sources**: raw/chapter-1.3.13.pdf
+**Sources**: chapter-1.3.13
 
 **Last updated**: 2026-05-02
 

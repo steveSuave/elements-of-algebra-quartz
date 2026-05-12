@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange's direct, terminating procedure for finding *all* integer values of $y$ that make $\sqrt{Ay^2+B}$ rational, equivalently solving $x^2 - Ay^2 = B$ in integers; reduces an arbitrary quadratic Diophantine equation in two unknowns to a Pell equation $t^2 - Au^2 = 1$ via continued fractions.
 
-**Sources**: additions-7.pdf (Articles 64–84).
+**Sources**: additions-7 (Articles 64–84).
 
 **Last updated**: 2026-05-10.
 

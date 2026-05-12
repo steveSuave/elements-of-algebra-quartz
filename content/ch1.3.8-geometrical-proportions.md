@@ -2,7 +2,7 @@
 
 **Summary**: Defines a geometrical proportion as the equality of two geometrical ratios, proves that the product of extremes equals the product of means, derives the Rule of Three, and establishes how proportions may be transposed, combined, and scaled.
 
-**Sources**: chapter-1.3.8.pdf
+**Sources**: chapter-1.3.8
 
 **Last updated**: 2026-05-01
 

@@ -2,7 +2,7 @@
 
 **Summary**: The case $n = 3$ of Fermat's Last Theorem: $x^3 + y^3 = z^3$ has no nontrivial integer solutions. Stronger, no two cubes can sum or differ by a cube, nor can they sum or differ to twice a cube. Euler gave the first widely-accepted proof (1770) in *Vollständige Anleitung zur Algebra* §243 — reproduced in [[ch2.0.15-questions-cubes]] — using infinite descent and arithmetic in $\mathbb{Z}[\sqrt{-3}]$.
 
-**Sources**: chapter-2.0.15.pdf
+**Sources**: chapter-2.0.15
 
 **Last updated**: 2026-05-09
 

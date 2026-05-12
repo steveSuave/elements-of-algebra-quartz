@@ -2,7 +2,7 @@
 
 **Summary**: Introduces fractions as quotients arising from non-exact division, defines proper/improper fractions and mixed numbers, establishes that unit fractions 1/n decrease toward but never reach zero, and derives the concept of infinity.
 
-**Sources**: chapter-1.1.7.pdf
+**Sources**: chapter-1.1.7
 
 **Last updated**: 2026-04-24
 
@@ -10,7 +10,7 @@
 
 ## §68–70: Fractions Defined
 
-When a dividend cannot be divided exactly by a divisor, the result is expressed as a **fraction** $\frac{a}{b}$, where $a$ is the **numerator** and $b$ is the **denominator**. The fraction expresses the quotient of $a$ divided by $b$ (source: chapter-1.1.7.pdf).
+When a dividend cannot be divided exactly by a divisor, the result is expressed as a **fraction** $\frac{a}{b}$, where $a$ is the **numerator** and $b$ is the **denominator**. The fraction expresses the quotient of $a$ divided by $b$ (source: chapter-1.1.7).
 
 ## §71–75: Types of Fractions
 
@@ -18,15 +18,15 @@ When a dividend cannot be divided exactly by a divisor, the result is expressed 
 - **Improper fraction**: numerator $\geq$ denominator; value $\geq 1$. Example: $\frac{7}{3} = 2\frac{1}{3}$.
 - **Mixed number**: integer plus a proper fraction. To convert an improper fraction, divide numerator by denominator and express the remainder: $\frac{43}{12} = 3\frac{7}{12}$.
 
-Special case: $\frac{a}{a} = 1$ for all $a \neq 0$ (source: chapter-1.1.7.pdf).
+Special case: $\frac{a}{a} = 1$ for all $a \neq 0$ (source: chapter-1.1.7).
 
 ## §76–77: Part-of-a-Whole Interpretation
 
-$\frac{3}{4}$ means: divide unity into 4 equal parts and take 3 of them. The denominator *names* (denotes) the parts; the numerator *counts* (numbers) them — hence the terms **denominator** and **numerator** (source: chapter-1.1.7.pdf).
+$\frac{3}{4}$ means: divide unity into 4 equal parts and take 3 of them. The denominator *names* (denotes) the parts; the numerator *counts* (numbers) them — hence the terms **denominator** and **numerator** (source: chapter-1.1.7).
 
 ## §78–80: Unit Fractions and Limits
 
-The unit fractions $\frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \ldots$ form a strictly decreasing sequence. However large the denominator, the fraction never becomes exactly 0 — each part, however small, still has a definite magnitude (source: chapter-1.1.7.pdf).
+The unit fractions $\frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \ldots$ form a strictly decreasing sequence. However large the denominator, the fraction never becomes exactly 0 — each part, however small, still has a definite magnitude (source: chapter-1.1.7).
 
 ## §81–84: Infinity
 
@@ -35,7 +35,7 @@ Since $\frac{1}{n} \to 0$ only as $n \to \infty$, the denominator must be **infi
 Reversing: dividing 1 by 0 gives $\infty$:
 $$\frac{1}{0} = \infty$$
 
-Further, $\frac{2}{0} = 2\infty$, so **infinity admits of degrees** — an infinitely great number may still be doubled, tripled, etc. (source: chapter-1.1.7.pdf). See [[infinity]].
+Further, $\frac{2}{0} = 2\infty$, so **infinity admits of degrees** — an infinitely great number may still be doubled, tripled, etc. (source: chapter-1.1.7). See [[infinity]].
 
 ## Related pages
 

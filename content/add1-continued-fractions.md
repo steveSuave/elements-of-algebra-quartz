@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange's first Addition develops the full theory of continued fractions: their genesis from any real number by iterated integer-part extraction, their convergents and best-approximation property, the alternation and error-bound theorems, and worked applications to calendar reform and the digits of $\pi$.
 
-**Sources**: additions-1.pdf
+**Sources**: additions-1
 
 **Last updated**: 2026-05-10
 

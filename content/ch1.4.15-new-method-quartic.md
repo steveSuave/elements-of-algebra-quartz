@@ -2,7 +2,7 @@
 
 **Summary**: Euler's own method assumes a root of the form $x = \sqrt{p} + \sqrt{q} + \sqrt{r}$ where $p,q,r$ satisfy an auxiliary cubic, deriving all four roots via sign combinations. Also shows how to eliminate the cubic term from a general quartic.
 
-**Sources**: raw/chapter-1.4.15.pdf
+**Sources**: chapter-1.4.15
 
 **Last updated**: 2026-05-03
 

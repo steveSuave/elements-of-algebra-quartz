@@ -2,7 +2,7 @@
 
 **Summary**: Integers greater than 1 that have no factors other than 1 and themselves; the building blocks from which all composite numbers are constructed by multiplication.
 
-**Sources**: chapter-1.1.4.pdf, chapter-1.1.6.pdf
+**Sources**: chapter-1.1.4, chapter-1.1.6
 
 **Last updated**: 2026-04-24
 
@@ -10,7 +10,7 @@
 
 ## Definition
 
-A **prime number** (Euler: *simple number*) is one that cannot be expressed as a product of two or more smaller positive integers. Equivalently, its only divisors are 1 and itself (source: chapter-1.1.4.pdf).
+A **prime number** (Euler: *simple number*) is one that cannot be expressed as a product of two or more smaller positive integers. Equivalently, its only divisors are 1 and itself (source: chapter-1.1.4).
 
 Unity (1) is not counted as prime.
 
@@ -18,7 +18,7 @@ Unity (1) is not counted as prime.
 
 $$2,\; 3,\; 5,\; 7,\; 11,\; 13,\; 17,\; 19,\; 23,\; 29,\; 31,\; 37,\; 41,\; 43,\; 47,\; \ldots$$
 
-Euler observes: *"we can trace no regular order; their increments being sometimes greater, sometimes less; and hitherto no one has been able to discover whether they follow any certain law or not"* (source: chapter-1.1.4.pdf).
+Euler observes: *"we can trace no regular order; their increments being sometimes greater, sometimes less; and hitherto no one has been able to discover whether they follow any certain law or not"* (source: chapter-1.1.4).
 
 ## Role in Factorisation
 
@@ -26,7 +26,7 @@ Every **composite number** decomposes into a product of primes (the Fundamental 
 
 $$360 = 2^3 \times 3^2 \times 5$$
 
-Once a number is expressed in prime factors, all its divisors can be listed by forming products of subsets of those factors — see [[ch1.1.6-properties-integers-divisors]] (source: chapter-1.1.4.pdf, chapter-1.1.6.pdf).
+Once a number is expressed in prime factors, all its divisors can be listed by forming products of subsets of those factors — see [[ch1.1.6-properties-integers-divisors]] (source: chapter-1.1.4, chapter-1.1.6).
 
 ## Composite Numbers
 

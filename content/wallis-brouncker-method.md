@@ -2,7 +2,7 @@
 
 **Summary**: The historical method for solving Pell's equation $p^2 = Aq^2 + 1$ in integers, due to Brouncker (in response to a challenge by Fermat), published by Wallis in his *Algebra* (1685). Equivalent to expanding $\sqrt A$ as a continued fraction and reading off principal convergents — but Wallis claimed any choice of approximation direction works, which Lagrange disproves in [[add8-pell-method-critique]].
 
-**Sources**: additions-8.pdf (Articles 85–87).
+**Sources**: additions-8 (Articles 85–87).
 
 **Last updated**: 2026-05-10.
 

@@ -2,7 +2,7 @@
 
 **Summary**: Decimal fractions in which one or more digits repeat indefinitely; every vulgar fraction produces either a terminating or a repeating decimal, and any repeating decimal equals a vulgar fraction with denominator consisting of 9s.
 
-**Sources**: raw/chapter-1.3.12.pdf
+**Sources**: chapter-1.3.12
 
 **Last updated**: 2026-05-02
 

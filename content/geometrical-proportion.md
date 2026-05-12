@@ -2,7 +2,7 @@
 
 **Summary**: A geometrical proportion $a:b::c:d$ holds if and only if $ad = bc$ (product of extremes equals product of means); this single condition governs all transpositions, derived proportions, the Rule of Three, and the combination of multiple proportions.
 
-**Sources**: chapter-1.3.8.pdf, chapter-1.3.9.pdf
+**Sources**: chapter-1.3.8, chapter-1.3.9
 
 **Last updated**: 2026-05-01
 

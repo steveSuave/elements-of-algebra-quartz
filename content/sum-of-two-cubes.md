@@ -2,7 +2,7 @@
 
 **Summary**: The proposition that $t^3+x^3=z^3$ has no nontrivial integer solutions — i.e., the sum of two positive integer cubes is never a cube. Cited by Euler as established (footnote 81) when explaining why $1+x^3$ admits no further cube values beyond $x=0,-1$. This is **Fermat's Last Theorem at exponent $n=3$**; Euler proves it in detail in [[ch2.0.15-questions-cubes]] §243 — see [[fermats-last-theorem-n3]].
 
-**Sources**: chapter-2.0.10.pdf, chapter-2.0.15.pdf
+**Sources**: chapter-2.0.10, chapter-2.0.15
 
 **Last updated**: 2026-05-09
 

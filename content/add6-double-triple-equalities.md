@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange's sixth Addition addresses the Diophantine problem of making **two or three formulas simultaneously** equal to perfect squares. Linear double equalities and certain triple equalities reduce to a **simple equality** soluble by Add. V. But two simultaneous quadratics in one variable lead to a **quartic** equality with no general method — pointing forward to Chapter IX.
 
-**Sources**: additions-6.pdf
+**Sources**: additions-6
 
 **Last updated**: 2026-05-10
 

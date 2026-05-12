@@ -2,7 +2,7 @@
 
 **Summary**: The foundational concept of Euler's algebra — anything capable of increase or diminution — which mathematics seeks to measure by comparing it to a chosen unit.
 
-**Sources**: chapter-1.1.1.pdf
+**Sources**: chapter-1.1.1
 
 **Last updated**: 2026-04-24
 
@@ -10,7 +10,7 @@
 
 ## Definition
 
-*Magnitude* (or *quantity*) is **whatever is capable of increase or diminution** (source: chapter-1.1.1.pdf). Examples: a sum of money, a weight, a length of rope.
+*Magnitude* (or *quantity*) is **whatever is capable of increase or diminution** (source: chapter-1.1.1). Examples: a sum of money, a weight, a length of rope.
 
 ## Measurement
 
@@ -18,7 +18,7 @@ To measure a magnitude, choose a known magnitude of the same kind as the **unit*
 
 > A number is nothing but the **proportion** of one magnitude to another arbitrarily assumed as the unit.
 
-(source: chapter-1.1.1.pdf)
+(source: chapter-1.1.1)
 
 ## Implications
 

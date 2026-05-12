@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange's theorem (Additions II, Art. 34) states that the continued-fraction expansion of any quadratic irrational is eventually periodic. The proof shows that the auxiliary $P^k, Q^k$ sequences appearing in the minimization of a binary quadratic form are bounded (by $E$ and $\sqrt{E}$ respectively), forcing recurrence on a finite integer lattice.
 
-**Sources**: additions-2.pdf
+**Sources**: additions-2
 
 **Last updated**: 2026-05-10
 

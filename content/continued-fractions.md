@@ -2,7 +2,7 @@
 
 **Summary**: A continued fraction (CF) expresses a quantity $a$ as a nested sum $\alpha + 1/(\beta + 1/(\gamma + \cdots))$, where $\alpha, \beta, \gamma, \ldots$ are integers. CFs terminate iff $a$ is rational, and provide the best possible rational approximations to irrational numbers.
 
-**Sources**: additions-1.pdf, additions-2.pdf
+**Sources**: additions-1, additions-2
 
 **Last updated**: 2026-05-10
 

@@ -2,7 +2,7 @@
 
 **Summary**: A geometrical ratio $a:b$ is the quotient $a/b$, answering "how many times is $a$ greater than $b$?"; it is invariant under common scaling and is reduced to lowest terms by dividing both terms by their GCD.
 
-**Sources**: chapter-1.3.6.pdf
+**Sources**: chapter-1.3.6
 
 **Last updated**: 2026-05-01
 

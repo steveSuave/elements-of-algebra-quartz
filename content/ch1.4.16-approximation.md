@@ -2,7 +2,7 @@
 
 **Summary**: When exact algebraic methods are unavailable — especially for degrees above four — Euler presents two iterative numerical techniques: a Newton-like linearization method and a recurrence-series method, both converging to a root from an initial guess.
 
-**Sources**: raw/chapter-1.4.16.pdf
+**Sources**: chapter-1.4.16
 
 **Last updated**: 2026-05-03
 

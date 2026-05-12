@@ -2,7 +2,7 @@
 
 **Summary**: The formula, derived by Euler following Cardano and Scipio Ferreo, that expresses one root of the depressed cubic $x^3 = fx + g$ as a sum of two nested cube roots.
 
-**Sources**: raw/chapter-1.4.12.pdf
+**Sources**: chapter-1.4.12
 
 **Last updated**: 2026-05-03
 

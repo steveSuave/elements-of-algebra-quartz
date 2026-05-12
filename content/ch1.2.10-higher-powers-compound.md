@@ -2,7 +2,7 @@
 
 **Summary**: Extends the study of binomial powers beyond squares and cubes to arbitrary degree, builds the Pascal's triangle coefficient table, and derives a direct formula for any coefficient without computing all preceding powers.
 
-**Sources**: chapter-1.2.10.pdf
+**Sources**: chapter-1.2.10
 
 **Last updated**: 2026-04-29
 
@@ -32,11 +32,11 @@ $$
 
 ## Powers of $a-b$ (article 342)
 
-The expansion of $(a-b)^n$ has the same absolute terms as $(a+b)^n$, with the sign rule: even-position terms keep $+$, odd-position terms (2nd, 4th, …) get $-$. The reason: $(-b)^k$ alternates sign, giving $-b,+b^2,-b^3,+b^4,\ldots$ (source: chapter-1.2.10.pdf)
+The expansion of $(a-b)^n$ has the same absolute terms as $(a+b)^n$, with the sign rule: even-position terms keep $+$, odd-position terms (2nd, 4th, …) get $-$. The reason: $(-b)^k$ alternates sign, giving $-b,+b^2,-b^3,+b^4,\ldots$ (source: chapter-1.2.10)
 
 ## Structure of Terms (article 344)
 
-Ignoring coefficients, every term in $(a+b)^n$ has the form $a^{n-k}b^k$ for $k=0,1,\ldots,n$. The sum of exponents is always $n$. The terms march from $a^n$ down to $b^n$ as $k$ increases. (source: chapter-1.2.10.pdf)
+Ignoring coefficients, every term in $(a+b)^n$ has the form $a^{n-k}b^k$ for $k=0,1,\ldots,n$. The sum of exponents is always $n$. The terms march from $a^n$ down to $b^n$ as $k$ increases. (source: chapter-1.2.10)
 
 ## Pascal's Triangle (article 345)
 
@@ -55,15 +55,15 @@ The coefficients form a triangular table:
 | 9th | 1, 9, 36, 84, 126, 126, 84, 36, 9, 1 |
 | 10th | 1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1 |
 
-The first and last coefficient in every row is 1. The second coefficient equals the exponent. Coefficients are symmetric (palindromic rows). See [[pascal-triangle]]. (source: chapter-1.2.10.pdf)
+The first and last coefficient in every row is 1. The second coefficient equals the exponent. Coefficients are symmetric (palindromic rows). See [[pascal-triangle]]. (source: chapter-1.2.10)
 
 ## Sum of Coefficients = $2^n$ (article 346)
 
-Setting $a=b=1$ makes every term equal 1, so $(1+1)^n = 2^n$ equals the sum of all coefficients in row $n$. Euler verifies this for rows 1 through 7. (source: chapter-1.2.10.pdf)
+Setting $a=b=1$ makes every term equal 1, so $(1+1)^n = 2^n$ equals the sum of all coefficients in row $n$. Euler verifies this for rows 1 through 7. (source: chapter-1.2.10)
 
 ## Symmetry of Coefficients (article 347)
 
-Coefficients increase from the first term to the middle, then decrease in the same order. For even powers there is a single largest term in the exact middle; for odd powers, two equal largest terms flank the middle. (source: chapter-1.2.10.pdf)
+Coefficients increase from the first term to the middle, then decrease in the same order. For even powers there is a single largest term in the exact middle; for odd powers, two equal largest terms flank the middle. (source: chapter-1.2.10)
 
 ## Direct Coefficient Formula (articles 348–351)
 
@@ -87,7 +87,7 @@ $$
 \binom{n}{k-1} = \frac{n(n-1)\cdots(n-k+2)}{1\cdot2\cdots(k-1)}
 $$
 
-Euler demonstrates the formula applied to the 10th power, and notes it extends to any exponent, exhibiting $(a+b)^{100}$ explicitly. See [[binomial-theorem]]. (source: chapter-1.2.10.pdf)
+Euler demonstrates the formula applied to the 10th power, and notes it extends to any exponent, exhibiting $(a+b)^{100}$ explicitly. See [[binomial-theorem]]. (source: chapter-1.2.10)
 
 ## Related pages
 

@@ -2,7 +2,7 @@
 
 **Summary**: Defines compound relations as the product of two or more geometrical ratios; introduces duplicate and triplicate ratios (ratios of squares and cubes); and applies these ideas to areas, volumes, falling bodies, diamond prices, and the Rule of Five.
 
-**Sources**: chapter-1.3.10.pdf
+**Sources**: chapter-1.3.10
 
 **Last updated**: 2026-05-01
 

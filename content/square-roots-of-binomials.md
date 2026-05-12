@@ -2,7 +2,7 @@
 
 **Summary**: A binomial surd $a \pm \sqrt{b}$ has a simplified square root $\sqrt{(a+c)/2} \pm \sqrt{(a-c)/2}$ (where $c = \sqrt{a^2-b}$) whenever $a^2 - b$ is a perfect square; otherwise the extraction cannot be simplified further.
 
-**Sources**: raw/chapter-1.4.8.pdf
+**Sources**: chapter-1.4.8
 
 **Last updated**: 2026-05-03
 
@@ -10,7 +10,7 @@
 
 ## Setup
 
-A **binomial** in Euler's sense is a two-term expression in which at least one term contains a square root, e.g. $3 + \sqrt{5}$ or $\sqrt{8} - \sqrt{3}$ (source: chapter-1.4.8.pdf, §669). Such binomials arise as solutions to quadratic equations and appear throughout the theory of equations.
+A **binomial** in Euler's sense is a two-term expression in which at least one term contains a square root, e.g. $3 + \sqrt{5}$ or $\sqrt{8} - \sqrt{3}$ (source: chapter-1.4.8, §669). Such binomials arise as solutions to quadratic equations and appear throughout the theory of equations.
 
 ## The root formula
 

@@ -2,7 +2,7 @@
 
 **Summary**: Develops four systematic rules for finding rational values of $x$ that make $a+bx+cx^2$ a perfect square; demonstrates infinite solution families and a bootstrap technique for exploiting a known solution; derives Pythagorean triples as a byproduct.
 
-**Sources**: chapter-2.0.4.pdf
+**Sources**: chapter-2.0.4
 
 **Last updated**: 2026-05-05
 
@@ -113,7 +113,7 @@ Selected values:
 | 7 | 5 | 49 | 1225 | 35 |
 | 17 | 12 | 288 | 41616 | 204 |
 
-(source: chapter-2.0.4.pdf, §49)
+(source: chapter-2.0.4, §49)
 
 ### Rule 3: $b^2-4ac$ is a perfect square (§50–52)
 

@@ -2,7 +2,7 @@
 
 **Summary**: Euler gives systematic rules for isolating the unknown $x$ in any linear equation, handling successive complications: constant terms, fractional coefficients, $x$ on both sides, $x$ in a denominator, radical expressions, and $x$ as an exponent.
 
-**Sources**: raw/chapter-1.4.2.pdf
+**Sources**: chapter-1.4.2
 
 **Last updated**: 2026-05-03
 

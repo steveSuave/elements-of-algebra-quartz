@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange surveys the historical method (Fermat → Brouncker → Wallis → Euler) for $p^2 = Aq^2 + 1$, points out gaps in earlier "demonstrations," and gives a counterexample showing that taking continued-fraction limits "in plus" rather than "in minus" can prevent the method from ever terminating.
 
-**Sources**: additions-8.pdf (Articles 85–87).
+**Sources**: additions-8 (Articles 85–87).
 
 **Last updated**: 2026-05-10.
 

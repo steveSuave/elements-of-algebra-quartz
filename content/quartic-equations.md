@@ -2,7 +2,7 @@
 
 **Summary**: Euler's treatment of equations of the fourth degree — four roots, Vieta's relations, the rational root theorem, Descartes' sign rule, and two general solution methods (Bombelli and the radical ansatz).
 
-**Sources**: raw/chapter-1.4.13.pdf, raw/chapter-1.4.14.pdf, raw/chapter-1.4.15.pdf
+**Sources**: chapter-1.4.13, chapter-1.4.14, chapter-1.4.15
 
 **Last updated**: 2026-05-03
 
@@ -19,7 +19,7 @@
 
 ## Four Roots
 
-Every quartic has exactly **four** roots (source: chapter-1.4.13.pdf, §752). They arise from the factored form:
+Every quartic has exactly **four** roots (source: chapter-1.4.13, §752). They arise from the factored form:
 
 $$(x-p)(x-q)(x-r)(x-s) = 0$$
 
@@ -27,7 +27,7 @@ Some roots may be [[imaginary-numbers|imaginary]]; Euler shows that the pure qua
 
 ## Vieta's Relations
 
-For $x^4 + ax^3 + bx^2 + cx + d = 0$ with roots $p, q, r, s$ (source: chapter-1.4.13.pdf, §754–755):
+For $x^4 + ax^3 + bx^2 + cx + d = 0$ with roots $p, q, r, s$ (source: chapter-1.4.13, §754–755):
 
 $$p+q+r+s = -a, \qquad \textstyle\sum pq = b, \qquad \textstyle\sum pqr = -c, \qquad pqrs = d$$
 

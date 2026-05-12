@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange's descent procedure for deciding whether $\sqrt{a + bx + cx^2}$ admits a rational $x$. After reducing to the canonical form $Ap^2 + Bq^2 = z^2$ with $A, B$ square-free, one substitutes $z = nq - Aq'$ with $|n| \le A/2$ and $A \mid n^2 - B$, obtaining a new equation with strictly smaller leading coefficient $A' = (n^2 - B)/A$. Iteration produces a strictly decreasing positive-integer sequence; termination yields either a square coefficient (success) or no valid residue (impossibility).
 
-**Sources**: additions-5.pdf, additions-7.pdf
+**Sources**: additions-5, additions-7
 
 **Last updated**: 2026-05-10
 

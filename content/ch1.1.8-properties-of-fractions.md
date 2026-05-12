@@ -2,7 +2,7 @@
 
 **Summary**: Shows that multiplying or dividing both numerator and denominator by the same number leaves a fraction's value unchanged, and uses this to reduce fractions to lowest terms via common divisors.
 
-**Sources**: chapter-1.1.8.pdf
+**Sources**: chapter-1.1.8
 
 **Last updated**: 2026-04-24
 
@@ -13,7 +13,7 @@
 Multiplying both terms of a fraction by the same number $m$ does not change its value:
 $$\frac{a}{b} = \frac{2a}{2b} = \frac{3a}{3b} = \frac{ma}{mb}$$
 
-**Proof**: If $c = a/b$, then $c \times b = a$, so $c \times mb = ma$, giving $c = ma/mb$ (source: chapter-1.1.8.pdf).
+**Proof**: If $c = a/b$, then $c \times b = a$, so $c \times mb = ma$, giving $c = ma/mb$ (source: chapter-1.1.8).
 
 Examples of equivalent families:
 $$\frac{1}{2} = \frac{2}{4} = \frac{3}{6} = \frac{4}{8} = \cdots, \qquad \frac{2}{3} = \frac{4}{6} = \frac{8}{12} = \cdots$$
@@ -25,15 +25,15 @@ To simplify a fraction, divide both numerator and denominator by a **common divi
 Example:
 $$\frac{48}{120} \;\xrightarrow{\div 2}\; \frac{24}{60} \;\xrightarrow{\div 2}\; \frac{12}{30} \;\xrightarrow{\div 2}\; \frac{6}{15} \;\xrightarrow{\div 3}\; \frac{2}{5}$$
 
-Since $\gcd(2,5) = 1$, the fraction $\frac{2}{5}$ is fully reduced (source: chapter-1.1.8.pdf).
+Since $\gcd(2,5) = 1$, the fraction $\frac{2}{5}$ is fully reduced (source: chapter-1.1.8).
 
 ## §92: Importance for Fraction Arithmetic
 
-The equivalence principle is the foundation of fraction arithmetic: before adding or subtracting fractions with different denominators, one transforms them into equivalent fractions sharing a common denominator (source: chapter-1.1.8.pdf).
+The equivalence principle is the foundation of fraction arithmetic: before adding or subtracting fractions with different denominators, one transforms them into equivalent fractions sharing a common denominator (source: chapter-1.1.8).
 
 ## §93: Integers as Fractions
 
-Every integer $n$ can be expressed as a fraction: $n = \frac{n}{1} = \frac{2n}{2} = \frac{3n}{3} = \cdots$ (source: chapter-1.1.8.pdf).
+Every integer $n$ can be expressed as a fraction: $n = \frac{n}{1} = \frac{2n}{2} = \frac{3n}{3} = \cdots$ (source: chapter-1.1.8).
 
 ## Related pages
 

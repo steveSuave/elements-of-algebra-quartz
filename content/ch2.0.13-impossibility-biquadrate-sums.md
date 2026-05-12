@@ -2,7 +2,7 @@
 
 **Summary**: Euler's celebrated proof — by **infinite descent** — that neither $x^4+y^4$ nor $x^4-y^4$ can be a square (for nontrivial integers). This is **Fermat's Last Theorem at exponent $n=4$**, the only case Fermat himself proved. Several derived impossibilities follow: $x^4+4y^4$, $x^4-4y^4$, $4x^4-y^4$, $2x^4\pm 2y^4$, and $x^4+2y^4$ are never squares. The chapter contrasts with $x^4-2y^4$, which **does** become a square in infinitely many cases (e.g., $3^4-2\cdot 2^4=49$).
 
-**Sources**: chapter-2.0.13.pdf
+**Sources**: chapter-2.0.13
 
 **Last updated**: 2026-05-09
 

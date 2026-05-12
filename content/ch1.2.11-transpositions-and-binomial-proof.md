@@ -2,7 +2,7 @@
 
 **Summary**: Proves the binomial coefficient formula by counting letter permutations; introduces factorials and the multinomial coefficient, and extends the result to powers of trinomials.
 
-**Sources**: chapter-1.2.11.pdf
+**Sources**: chapter-1.2.11
 
 **Last updated**: 2026-04-29
 
@@ -14,7 +14,7 @@ Euler explains *why* the binomial coefficients have the values they do. When $(a
 
 Examples from the 4th power:
 - $a^3b = aaab$: 4 orderings ($aaab, aaba, abaa, baaa$) → coefficient 4.
-- $a^2b^2 = aabb$: 6 orderings ($aabb, abba, baba, abab, bbaa, baab$) → coefficient 6. (source: chapter-1.2.11.pdf)
+- $a^2b^2 = aabb$: 6 orderings ($aabb, abba, baba, abab, bbaa, baab$) → coefficient 6. (source: chapter-1.2.11)
 
 ## Factorials: Permutations of $n$ Distinct Letters (articles 355–356)
 
@@ -33,7 +33,7 @@ For $n$ mutually distinct letters, the number of orderings (permutations) grows 
 | 9 | $9!= 362880$ |
 | 10 | $10!= 3628800$ |
 
-In general, $n$ distinct letters admit $n! = n(n-1)\cdots 2\cdot 1$ orderings. Each additional letter multiplies the count by the new total. See [[factorials]]. (source: chapter-1.2.11.pdf)
+In general, $n$ distinct letters admit $n! = n(n-1)\cdots 2\cdot 1$ orderings. Each additional letter multiplies the count by the new total. See [[factorials]]. (source: chapter-1.2.11)
 
 ## Repeated Letters (articles 357–358)
 
@@ -45,7 +45,7 @@ $$
 \frac{6!}{3!\cdot 2!\cdot 1!} = \frac{720}{6\cdot 2\cdot 1} = 60
 $$
 
-(source: chapter-1.2.11.pdf)
+(source: chapter-1.2.11)
 
 ## Proof of the Binomial Coefficient Formula (article 359)
 
@@ -61,7 +61,7 @@ Euler verifies for the 7th power term by term:
 - $a^5b^2$: $\dfrac{7!}{5!\,2!} = \dfrac{7\cdot6}{1\cdot2} = 21$
 - $a^4b^3$: $\dfrac{7!}{4!\,3!} = \dfrac{7\cdot6\cdot5}{1\cdot2\cdot3} = 35$
 
-This confirms the descending-fraction rule of [[ch1.2.10-higher-powers-compound]]. (source: chapter-1.2.11.pdf)
+This confirms the descending-fraction rule of [[ch1.2.10-higher-powers-compound]]. (source: chapter-1.2.11)
 
 ## Extension to Multinomials (article 360)
 
@@ -71,7 +71,7 @@ $$
 (a+b+c)^3 = a^3+3a^2b+3a^2c+3ab^2+6abc+3ac^2+b^3+3b^2c+3bc^2+c^3
 $$
 
-Setting $a=b=c=1$ gives $27 = 3^3$ ✓; setting $a=b=1,\,c=-1$ gives $1^3=1$ ✓. (source: chapter-1.2.11.pdf)
+Setting $a=b=c=1$ gives $27 = 3^3$ ✓; setting $a=b=1,\,c=-1$ gives $1^3=1$ ✓. (source: chapter-1.2.11)
 
 ## Related pages
 

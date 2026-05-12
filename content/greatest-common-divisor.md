@@ -2,7 +2,7 @@
 
 **Summary**: The greatest common divisor of two integers is found by the Euclidean algorithm — repeated division with remainder — which Euler proves correct via the invariance of the GCD under the operation $a \mapsto a - nb$.
 
-**Sources**: chapter-1.3.7.pdf, additions-1.pdf
+**Sources**: chapter-1.3.7, additions-1
 
 **Last updated**: 2026-05-10
 

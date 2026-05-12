@@ -2,7 +2,7 @@
 
 **Summary**: Euler uses multiplication and squaring of compound quantities to derive reusable equalities: the binomial square, perfect square of any polynomial, difference of two squares, and sum/difference of two cubes.
 
-**Sources**: chapter-1.2.3.pdf, chapter-1.2.6.pdf, chapter-1.2.10.pdf, additions-9.pdf
+**Sources**: chapter-1.2.3, chapter-1.2.6, chapter-1.2.10, additions-9
 
 **Last updated**: 2026-05-10
 
@@ -10,13 +10,13 @@
 
 ## Binomial Square
 
-From Chapter 1.2.6, squaring $a+b$ by direct multiplication gives (source: chapter-1.2.6.pdf)
+From Chapter 1.2.6, squaring $a+b$ by direct multiplication gives (source: chapter-1.2.6)
 
 $$
 (a+b)^2 = a^2 + 2ab + b^2,\qquad (a-b)^2 = a^2 - 2ab + b^2.
 $$
 
-The rule extends to any number of terms: the square of a polynomial equals the sum of the squares of all terms plus twice every cross-product. For three terms: (source: chapter-1.2.6.pdf)
+The rule extends to any number of terms: the square of a polynomial equals the sum of the squares of all terms plus twice every cross-product. For three terms: (source: chapter-1.2.6)
 
 $$
 (a+b+c)^2 = a^2+b^2+c^2+2ab+2ac+2bc.
@@ -24,7 +24,7 @@ $$
 
 ## Binomial Cube
 
-From Chapter 1.2.9 (source: chapter-1.2.9.pdf):
+From Chapter 1.2.9 (source: chapter-1.2.9):
 
 $$
 (a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3.
@@ -38,9 +38,9 @@ Euler derives
 $$
 (a+b)(a-b)=a^2-b^2.
 $$
-(source: chapter-1.2.3.pdf)
+(source: chapter-1.2.3)
 
-He then observes that the difference of two square numbers is always composite, because it factors by the sum and difference of the roots. (source: chapter-1.2.3.pdf)
+He then observes that the difference of two square numbers is always composite, because it factors by the sum and difference of the roots. (source: chapter-1.2.3)
 
 ## Sum and Difference of Two Cubes
 
@@ -52,9 +52,9 @@ and
 $$
 (a-b)(a^2+ab+b^2)=a^3-b^3.
 $$
-(source: chapter-1.2.3.pdf)
+(source: chapter-1.2.3)
 
-These identities become building blocks for larger factorizations, including one that yields \(a^6-b^6\). (source: chapter-1.2.3.pdf)
+These identities become building blocks for larger factorizations, including one that yields \(a^6-b^6\). (source: chapter-1.2.3)
 
 ## Binomial Theorem (General Identity)
 
@@ -64,11 +64,11 @@ $$
 (a+b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k
 $$
 
-where $\binom{n}{k} = \dfrac{n!}{k!(n-k)!}$. The squares and cubes above correspond to $n=2$ and $n=3$ respectively. When $n$ is fractional or negative the identity produces an [[infinite-series]]. See [[binomial-theorem]] and [[pascal-triangle]]. (source: chapter-1.2.10.pdf)
+where $\binom{n}{k} = \dfrac{n!}{k!(n-k)!}$. The squares and cubes above correspond to $n=2$ and $n=3$ respectively. When $n$ is fractional or negative the identity produces an [[infinite-series]]. See [[binomial-theorem]] and [[pascal-triangle]]. (source: chapter-1.2.10)
 
 ## Norm-Form Composition Identities (Add. IX)
 
-Lagrange (additions-9.pdf, Arts. 89, 91) gives multiplicative identities for [[norm-forms]] of arbitrary degree.
+Lagrange (additions-9, Arts. 89, 91) gives multiplicative identities for [[norm-forms]] of arbitrary degree.
 
 **Quadratic** ($s^2 - as + b = 0$):
 $$(x^2 + axy + by^2)(x'^2 + ax'y' + by'^2) = X^2 + aXY + bY^2$$
@@ -86,7 +86,7 @@ satisfies $N(x,y,z) \cdot N(x',y',z') = N(X,Y,Z)$ for explicit bilinear $X, Y, Z
 
 ## Role in the Book
 
-These formulas show that multiplication of compound quantities is not only a computational rule but also a way to expose hidden structure in expressions. The binomial identities generalise into the [[binomial-theorem]], one of the central results of the book. (source: chapter-1.2.3.pdf)
+These formulas show that multiplication of compound quantities is not only a computational rule but also a way to expose hidden structure in expressions. The binomial identities generalise into the [[binomial-theorem]], one of the central results of the book. (source: chapter-1.2.3)
 
 ## Related pages
 

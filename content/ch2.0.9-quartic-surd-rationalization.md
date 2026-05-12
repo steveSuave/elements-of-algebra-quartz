@@ -2,7 +2,7 @@
 
 **Summary**: Treats the radicand-quartic case in three subclasses — first term square, last term square, both squares — yielding up to six new values from a single application; develops the bootstrap $x=h+y$ from a known solution and the Möbius-style substitution $x=h(1+y)/(1-y)$; closes by acknowledging that the techniques fail at degree 5 and beyond, marking the frontier of the subject.
 
-**Sources**: chapter-2.0.9.pdf
+**Sources**: chapter-2.0.9
 
 **Last updated**: 2026-05-09
 

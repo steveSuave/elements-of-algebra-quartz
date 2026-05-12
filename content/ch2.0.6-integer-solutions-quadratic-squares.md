@@ -2,7 +2,7 @@
 
 **Summary**: Given a seed integer solution to $ax^2 + b = y^2$ and integer values $m$, $n$ satisfying the [[pell-equation]] $m^2 = an^2 + 1$, derives a recurrence that produces infinitely many further integer solutions; applies the method to triangular, pentagonal, and hexagonal numbers that are simultaneously squares.
 
-**Sources**: chapter-2.0.6.pdf
+**Sources**: chapter-2.0.6
 
 **Last updated**: 2026-05-08
 
@@ -89,7 +89,7 @@ The $z$-th triangular number $T_z = z(z+1)/2$ is a square $x^2$ iff $8x^2 + 1 = 
 | $204$ | $577$ | $288$ |
 | $1189$ | $3363$ | $1681$ |
 
-The triangular squares are $T_0=0$, $T_1=1$, $T_8=36$, $T_{49}=1225$, $T_{288}=41616$, $T_{1681}=1413721$, $\ldots$ (source: chapter-2.0.6.pdf, §88)
+The triangular squares are $T_0=0$, $T_1=1$, $T_8=36$, $T_{49}=1225$, $T_{288}=41616$, $T_{1681}=1413721$, $\ldots$ (source: chapter-2.0.6, §88)
 
 ### Question 3 (§89): Pentagonal numbers that are squares
 
@@ -103,7 +103,7 @@ The $z$-th pentagon is $(3z^2-z)/2$. Setting equal to $x^2$ leads to $24x^2+1=(6
 | $99$ | $485$ | $81$ |
 | $980$ | $4801$ | $2401/3$ |
 
-Integer pentagons that are squares: $P_1 = 1$, $P_{81} = 9801$, $\ldots$ (source: chapter-2.0.6.pdf, §89)
+Integer pentagons that are squares: $P_1 = 1$, $P_{81} = 9801$, $\ldots$ (source: chapter-2.0.6, §89)
 
 ### Question 4 (§90): $7x^2 + 2 = y^2$
 

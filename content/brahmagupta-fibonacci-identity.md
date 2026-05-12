@@ -2,7 +2,7 @@
 
 **Summary**: The multiplicative identity $(p^2+cq^2)(r^2+cs^2) = x^2+cy^2$ where $x=pr-cqs$, $y=ps+qr$ (with a second representation by sign-flipping $q$). Shows that the set of integers representable as $x^2+cy^2$ is **closed under multiplication**. For $c=1$ this is the classical sum-of-two-squares identity; for $c=-N$ it gives Pell composition. Euler derives it in [[ch2.0.11-quadratic-form-factorization]] §170 by complex factorization $x^2+cy^2 = (x+y\sqrt{-c})(x-y\sqrt{-c})$.
 
-**Sources**: chapter-2.0.11.pdf, chapter-2.0.12.pdf, additions-9.pdf
+**Sources**: chapter-2.0.11, chapter-2.0.12, additions-9
 
 **Last updated**: 2026-05-10
 

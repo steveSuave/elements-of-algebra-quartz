@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange's fifth Addition gives the **first systematic decision procedure** for rationality of $\sqrt{a + bx + cx^2}$. Reducing to the canonical equation $Ap^2 + Bq^2 = z^2$, he constructs a strictly decreasing sequence $A, A', A'', \ldots$ of integer coefficients via residue substitutions $z = nq - Aq'$ with $|n| \le A/2$ and $A \mid n^2 - B$. Termination is guaranteed: either the procedure exhibits a rational solution, or it reaches an impossibility — no trial-and-error required.
 
-**Sources**: additions-5.pdf
+**Sources**: additions-5
 
 **Last updated**: 2026-05-10
 

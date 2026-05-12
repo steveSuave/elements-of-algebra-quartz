@@ -2,7 +2,7 @@
 
 **Summary**: The Pell equation $m^2 = an^2 + 1$ (or equivalently $m^2 - an^2 = 1$) is a Diophantine equation whose integer solutions are the key ingredient in generating infinite families of integer solutions to $ax^2 + b = y^2$; Euler describes Pell's iterative descent method for finding the minimal positive solution.
 
-**Sources**: chapter-2.0.6.pdf, chapter-2.0.7.pdf, chapter-2.0.11.pdf, chapter-2.0.12.pdf, chapter-2.0.13.pdf, additions-2.pdf, additions-7.pdf, additions-8.pdf
+**Sources**: chapter-2.0.6, chapter-2.0.7, chapter-2.0.11, chapter-2.0.12, chapter-2.0.13, additions-2, additions-7, additions-8
 
 **Last updated**: 2026-05-10
 
@@ -24,7 +24,7 @@ The Pell equation is the engine of [[ch2.0.6-integer-solutions-quadratic-squares
 
 $$x = mf + ng, \qquad y = mg + anf$$
 
-is also an integer solution to $ax^2 + b = y^2$. Iterating this map from a single seed $(f, g)$ produces an infinite sequence of solutions. (source: chapter-2.0.6.pdf, §82–86)
+is also an integer solution to $ax^2 + b = y^2$. Iterating this map from a single seed $(f, g)$ produces an infinite sequence of solutions. (source: chapter-2.0.6, §82–86)
 
 ---
 
@@ -148,7 +148,7 @@ Lagrange proves this exhausts all solutions: any putative intermediate $(\theta,
 The binomial expansion gives
 $$t = T^m + \binom m2 A T^{m-2} V^2 + \binom m4 A^2 T^{m-4} V^4 + \cdots$$
 $$u = mT^{m-1}V + \binom m3 A T^{m-3}V^3 + \cdots$$
-which is the same as the [[ch2.0.12-quadratic-form-as-power]] machinery applied to the form $t^2 - Au^2$ at the value $1$. (source: additions-7.pdf, Art. 75)
+which is the same as the [[ch2.0.12-quadratic-form-as-power]] machinery applied to the form $t^2 - Au^2$ at the value $1$. (source: additions-7, Art. 75)
 
 ---
 

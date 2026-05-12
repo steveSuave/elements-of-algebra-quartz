@@ -2,7 +2,7 @@
 
 **Summary**: Solves complete (mixt) quadratic equations by completing the square, derives the quadratic formula, presents an equivalent substitution method, and illustrates with ten worked commercial and geometric problems.
 
-**Sources**: raw/chapter-1.4.6.pdf
+**Sources**: chapter-1.4.6
 
 **Last updated**: 2026-05-03
 
@@ -10,7 +10,7 @@
 
 ## Setup
 
-A **mixt** (complete) quadratic contains all three kinds of terms. Dividing through by the leading coefficient and rearranging, every such equation can be written as (source: chapter-1.4.6.pdf, §639):
+A **mixt** (complete) quadratic contains all three kinds of terms. Dividing through by the leading coefficient and rearranging, every such equation can be written as (source: chapter-1.4.6, §639):
 
 $$x^2 \pm px = \pm q$$
 

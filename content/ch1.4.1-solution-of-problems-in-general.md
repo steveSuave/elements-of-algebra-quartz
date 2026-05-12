@@ -2,7 +2,7 @@
 
 **Summary**: Euler defines algebra as the science of finding unknown quantities from known ones, introduces the notion of an equation, states the principles governing valid equation transformations, and classifies equations by the highest power of the unknown.
 
-**Sources**: raw/chapter-1.4.1.pdf
+**Sources**: chapter-1.4.1
 
 **Last updated**: 2026-05-03
 

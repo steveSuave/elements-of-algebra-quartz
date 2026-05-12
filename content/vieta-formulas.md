@@ -2,7 +2,7 @@
 
 **Summary**: For a quadratic $x^2 - ax + b = 0$ with roots $p$ and $q$, Euler shows that $p + q = a$ (sum equals coefficient of $x$) and $pq = b$ (product equals constant term); these relations hold even when the roots are imaginary.
 
-**Sources**: raw/chapter-1.4.9.pdf, raw/chapter-1.4.11.pdf, raw/chapter-1.4.13.pdf
+**Sources**: chapter-1.4.9, chapter-1.4.11, chapter-1.4.13
 
 **Last updated**: 2026-05-03
 
@@ -10,7 +10,7 @@
 
 ## Derivation
 
-Every quadratic with roots $p$ and $q$ can be written as (source: chapter-1.4.9.pdf, §694–695):
+Every quadratic with roots $p$ and $q$ can be written as (source: chapter-1.4.9, §694–695):
 
 $$(x - p)(x - q) = x^2 - (p+q)x + pq = 0$$
 
@@ -41,7 +41,7 @@ To build a quadratic with given roots $p$ and $q$, write $(x-p)(x-q) = 0$, expan
 
 ## Extension to cubics
 
-For a monic cubic $x^3 - ax^2 + bx - c = 0$ with roots $p, q, r$ (source: chapter-1.4.11.pdf, §722):
+For a monic cubic $x^3 - ax^2 + bx - c = 0$ with roots $p, q, r$ (source: chapter-1.4.11, §722):
 
 $$p + q + r = a, \qquad pq + pr + qr = b, \qquad pqr = c$$
 
@@ -49,7 +49,7 @@ The constant term $c = pqr$ immediately implies the [[rational-root-theorem]]: a
 
 ## Extension to quartics (§754–755)
 
-For a monic quartic $x^4 + ax^3 + bx^2 + cx + d = 0$ with roots $p, q, r, s$ (source: chapter-1.4.13.pdf, §754–755):
+For a monic quartic $x^4 + ax^3 + bx^2 + cx + d = 0$ with roots $p, q, r, s$ (source: chapter-1.4.13, §754–755):
 
 $$p+q+r+s = -a$$
 $$pq+pr+ps+qr+qs+rs = b$$

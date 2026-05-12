@@ -2,7 +2,7 @@
 
 **Summary**: Four worked questions transforming formulas into cubes, plus the **proof of Fermat's Last Theorem at $n=3$** (Euler's celebrated result) and a companion theorem that no sum or difference of two cubes can equal twice a cube. Closes Euler's treatise on indeterminate analysis (§250).
 
-**Sources**: chapter-2.0.15.pdf
+**Sources**: chapter-2.0.15
 
 **Last updated**: 2026-05-09
 

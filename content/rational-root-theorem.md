@@ -2,7 +2,7 @@
 
 **Summary**: Any rational root of an integer-coefficient monic cubic must be an integer divisor of the constant term; Euler proves this from Vieta's product-of-roots relation and from the impossibility of fractional denominators.
 
-**Sources**: raw/chapter-1.4.11.pdf, raw/chapter-1.4.12.pdf, raw/chapter-1.4.13.pdf
+**Sources**: chapter-1.4.11, chapter-1.4.12, chapter-1.4.13
 
 **Last updated**: 2026-05-03
 
@@ -10,7 +10,7 @@
 
 ## Statement
 
-For a monic cubic with integer coefficients $x^3 - ax^2 + bx - c = 0$, every **rational** root must be an **integer divisor of $c$** (source: chapter-1.4.11.pdf, §722).
+For a monic cubic with integer coefficients $x^3 - ax^2 + bx - c = 0$, every **rational** root must be an **integer divisor of $c$** (source: chapter-1.4.11, §722).
 
 ## Proof via Vieta (§722)
 
@@ -31,11 +31,11 @@ The first term has denominator $q^3$; all other terms have denominators $q^2$, $
 3. Substitute each candidate; if one satisfies the equation, divide by $(x - r)$ to reduce to a quadratic.
 4. If **no** divisor works, apply [[cardanos-rule]].
 
-For equations with fractional or non-unit leading coefficients, first clear denominators with $x = y/n$ or use $x = 1/z$ when the constant term is 1 (source: chapter-1.4.11.pdf, §723–724).
+For equations with fractional or non-unit leading coefficients, first clear denominators with $x = y/n$ or use $x = 1/z$ when the constant term is 1 (source: chapter-1.4.11, §723–724).
 
 ## Extension to quartics (§756)
 
-The same argument holds for quartics: since the constant term $d = pqrs$ (product of all four roots), any rational root of a monic integer-coefficient quartic must divide $d$ (source: chapter-1.4.13.pdf, §756). After finding a root $r$, divide the quartic by $(x-r)$ to get a cubic solvable by [[cardanos-rule]]. Use [[descartes-sign-rule]] to determine which divisors (positive or negative) to test first.
+The same argument holds for quartics: since the constant term $d = pqrs$ (product of all four roots), any rational root of a monic integer-coefficient quartic must divide $d$ (source: chapter-1.4.13, §756). After finding a root $r$, divide the quartic by $(x-r)$ to get a cubic solvable by [[cardanos-rule]]. Use [[descartes-sign-rule]] to determine which divisors (positive or negative) to test first.
 
 ## Related pages
 

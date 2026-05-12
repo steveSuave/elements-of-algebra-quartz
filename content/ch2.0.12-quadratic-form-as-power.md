@@ -2,7 +2,7 @@
 
 **Summary**: Asks when $ax^2+cy^2$ can be made a perfect $n$-th power for chosen integers $x,y$. Even powers require $a=1$ (or knowledge of one representation case). Odd powers always work for any $a,c$. The technique sets $x\sqrt a + y\sqrt{-c} = (p\sqrt a + q\sqrt{-c})^n$ and reads off $x,y$ from rational and irrational parts. Yields explicit polynomial parametrizations for squares, cubes, biquadrates, and fifth powers, with worked examples like $11^2+2^2=125=5^3$, $5^2+2=27=3^3$, $2^2+1^2=125^{?}$, and the subtle Pell-related case $2\cdot 4^2-5=27=3^3$ that escapes the basic parametrization.
 
-**Sources**: chapter-2.0.12.pdf
+**Sources**: chapter-2.0.12
 
 **Last updated**: 2026-05-09
 

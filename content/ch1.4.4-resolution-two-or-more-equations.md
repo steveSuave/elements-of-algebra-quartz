@@ -2,7 +2,7 @@
 
 **Summary**: Euler develops systematic methods for solving simultaneous linear equations in two or more unknowns: the substitution method, explicit general formulas for two-variable systems, recursive elimination for three or more variables, and an auxiliary-variable trick (introducing the sum $s = x+y+z$) that greatly simplifies certain problems.
 
-**Sources**: raw/chapter-1.4.4.pdf
+**Sources**: chapter-1.4.4
 
 **Last updated**: 2026-05-03
 
@@ -30,7 +30,7 @@ Cross-multiplying and collecting gives the **general solution**:
 
 $$y = \frac{ah - fc}{ag - bf}, \qquad x = \frac{cg - bh}{ag - bf}.$$
 
-These formulas are the 2×2 case of what is now called Cramer's rule, derived here purely by algebraic manipulation without any matrix language. (source: chapter-1.4.4.pdf, §608)
+These formulas are the 2×2 case of what is now called Cramer's rule, derived here purely by algebraic manipulation without any matrix language. (source: chapter-1.4.4, §608)
 
 **Q1** (§609): Sum of two numbers = 15, difference = 7. $x + y = 15$, $x - y = 7$. From the first, $x = 15 - y$; from the second, $x = 7 + y$. Equating: $y = 4$, $x = 11$.
 

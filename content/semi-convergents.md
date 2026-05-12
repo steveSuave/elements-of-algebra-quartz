@@ -2,7 +2,7 @@
 
 **Summary**: Between two consecutive principal [[convergents]] $p_{n-1}/q_{n-1}$ and $p_n/q_n$ — when the partial quotient $a_n > 1$ — Lagrange inserts $a_n - 1$ **intermediate fractions** by replacing $a_n$ in turn by $1, 2, \ldots, a_n - 1$. They form an arithmetic progression of numerators and denominators and share the optimality property *within their monotone series*.
 
-**Sources**: additions-1.pdf
+**Sources**: additions-1
 
 **Last updated**: 2026-05-10
 

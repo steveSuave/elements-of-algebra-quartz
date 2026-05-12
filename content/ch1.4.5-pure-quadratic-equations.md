@@ -2,7 +2,7 @@
 
 **Summary**: Defines equations of the second degree, introduces pure (incomplete) quadratics lacking the linear term, solves them by square-root extraction, and illustrates with five worked problems.
 
-**Sources**: raw/chapter-1.4.5.pdf
+**Sources**: chapter-1.4.5
 
 **Last updated**: 2026-05-03
 
@@ -10,7 +10,7 @@
 
 ## Structure of a quadratic equation
 
-A **second-degree equation** contains the square $x^2$ of the unknown but no higher power. After reducing like terms and moving everything to one side, every quadratic takes the general form (source: chapter-1.4.5.pdf, §626):
+A **second-degree equation** contains the square $x^2$ of the unknown but no higher power. After reducing like terms and moving everything to one side, every quadratic takes the general form (source: chapter-1.4.5, §626):
 
 $$ax^2 \pm bx \pm c = 0$$
 
@@ -42,7 +42,7 @@ The $\pm$ sign is essential: every pure quadratic has **two solutions**, one pos
 | 2 | $c/a$ is positive but not a square | $x$ is irrational (a surd); approximated by the methods of [[square-roots-and-irrational-numbers]] |
 | 3 | $c/a$ is negative | $x$ is [[imaginary-numbers\|imaginary]]; the original problem is inherently impossible |
 
-(source: chapter-1.4.5.pdf, §630–631)
+(source: chapter-1.4.5, §630–631)
 
 ## Double solution
 

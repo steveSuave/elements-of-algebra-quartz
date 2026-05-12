@@ -2,7 +2,7 @@
 
 **Summary**: Defines pure (incomplete) cubic equations $x^3 = a$, shows by polynomial division that every cubic has three roots, and derives the two imaginary cube roots alongside the real one.
 
-**Sources**: raw/chapter-1.4.10.pdf
+**Sources**: chapter-1.4.10
 
 **Last updated**: 2026-05-03
 

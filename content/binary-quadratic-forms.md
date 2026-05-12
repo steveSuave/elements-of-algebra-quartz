@@ -2,7 +2,7 @@
 
 **Summary**: A binary quadratic form is a homogeneous degree-2 polynomial $F(p, q) = Ap^2 + Bpq + Cq^2$ in two integer variables. Lagrange's *Additions* Chapter II shows that the minimum of $|F(p, q)|$ over positive integer $p, q$ is computed by a periodic recursion on auxiliary integers $P^k, Q^k$, derived from the continued-fraction expansion of one root of $Ax^2 + Bx + C = 0$.
 
-**Sources**: additions-2.pdf, additions-7.pdf, additions-9.pdf
+**Sources**: additions-2, additions-7, additions-9
 
 **Last updated**: 2026-05-10
 

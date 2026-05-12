@@ -2,7 +2,7 @@
 
 **Summary**: A *simple equality* in the Diophantine tradition is one formula to be made a perfect power; a *double equality* is two such conditions on the same unknowns simultaneously, and a *triple equality* three. Lagrange's Add. VI shows that every linear double equality and every linear-in-two-unknowns triple equality reduces to a simple equality solvable by his Add. V algorithm — but two simultaneous quadratics in one unknown produces a **quartic** equality with no general method.
 
-**Sources**: additions-6.pdf
+**Sources**: additions-6
 
 **Last updated**: 2026-05-10
 

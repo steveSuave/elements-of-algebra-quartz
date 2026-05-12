@@ -2,7 +2,7 @@
 
 **Summary**: Defines division as the inverse of multiplication, introduces dividend/divisor/quotient terminology, handles remainders, and establishes that sign rules for division mirror those for multiplication.
 
-**Sources**: chapter-1.1.5.pdf
+**Sources**: chapter-1.1.5
 
 **Last updated**: 2026-04-24
 
@@ -16,13 +16,13 @@ To **divide** a number is to separate it into a given number of equal parts and 
 - **Divisor**: the number of equal parts (or the number one divides by).
 - **Quotient**: the size of one part.
 
-Division is the inverse of multiplication: the quotient times the divisor reproduces the dividend (source: chapter-1.1.5.pdf).
+Division is the inverse of multiplication: the quotient times the divisor reproduces the dividend (source: chapter-1.1.5).
 
 ## §49–51: Algebraic Examples
 
 $$\frac{ab}{a} = b, \qquad \frac{ab}{b} = a, \qquad \frac{abc}{a} = bc, \qquad \frac{12mn}{3m} = 4n$$
 
-Dividing any number by 1 returns the number; dividing by itself returns 1 (source: chapter-1.1.5.pdf).
+Dividing any number by 1 returns the number; dividing by itself returns 1 (source: chapter-1.1.5).
 
 ## §52–54: Remainders
 
@@ -32,7 +32,7 @@ $$24 \div 7: \quad 7 \times 3 = 21, \quad \text{remainder } 3$$
 
 **Proof check**: $\text{Divisor} \times \text{Quotient} + \text{Remainder} = \text{Dividend}$.
 
-When exact division is impossible among integers, [[fractions]] are needed (source: chapter-1.1.5.pdf).
+When exact division is impossible among integers, [[fractions]] are needed (source: chapter-1.1.5).
 
 ## §55–57: Sign Rules for Division
 
@@ -47,7 +47,7 @@ Same rules as multiplication:
 
 *Like signs give +; unlike signs give −.*
 
-Examples: $18pq \div (-3p) = -6q$; $\quad -54abc \div (-9b) = +6ac$ (source: chapter-1.1.5.pdf).
+Examples: $18pq \div (-3p) = -6q$; $\quad -54abc \div (-9b) = +6ac$ (source: chapter-1.1.5).
 
 ## Related pages
 

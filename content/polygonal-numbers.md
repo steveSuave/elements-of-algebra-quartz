@@ -2,7 +2,7 @@
 
 **Summary**: Polygonal numbers are the partial sums of arithmetical progressions starting at 1; each class (triangular, square, pentagonal, hexagonal, …) corresponds to a fixed common difference, and a single general formula covers all cases.
 
-**Sources**: chapter-1.3.5.pdf, chapter-1.4.7.pdf, chapter-2.0.4.pdf
+**Sources**: chapter-1.3.5, chapter-1.4.7, chapter-2.0.4
 
 **Last updated**: 2026-05-05
 
@@ -67,7 +67,7 @@ $$x = \frac{2n^2}{m^2-2n^2}.$$
 | 7 | 5 | 49 | 1225 | 35 |
 | 17 | 12 | 288 | 41616 | 204 |
 
-(source: chapter-2.0.4.pdf, §49). The sequence of such $x$ values (1, 8, 49, 288, …) is infinite.
+(source: chapter-2.0.4, §49). The sequence of such $x$ values (1, 8, 49, 288, …) is infinite.
 
 ## Related pages
 

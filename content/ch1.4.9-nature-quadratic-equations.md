@@ -2,7 +2,7 @@
 
 **Summary**: Explains why quadratics always have exactly two solutions by factoring into linear factors, derives Vieta's formulas relating roots to coefficients, determines when roots are real vs. imaginary via the discriminant, and shows how a known root yields the second by polynomial division.
 
-**Sources**: raw/chapter-1.4.9.pdf
+**Sources**: chapter-1.4.9
 
 **Last updated**: 2026-05-03
 
@@ -10,7 +10,7 @@
 
 ## The fundamental principle
 
-Any product of factors equals zero if and only if at least one factor is zero (source: chapter-1.4.9.pdf, §692). This is the key that unlocks the double solution.
+Any product of factors equals zero if and only if at least one factor is zero (source: chapter-1.4.9, §692). This is the key that unlocks the double solution.
 
 **Example**: $x^2 - 12x + 35 = 0$ factors as $(x-5)(x-7) = 0$. The two solutions $x=5$ and $x=7$ arise because each factor can be set to zero independently.
 

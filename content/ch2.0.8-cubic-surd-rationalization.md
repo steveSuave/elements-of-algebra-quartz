@@ -2,7 +2,7 @@
 
 **Summary**: Extends the rationalization techniques of [[ch2.0.4-surd-rationalization]] to cubic radicands; introduces two ansatz methods (root $= f+px$ and root $= f+px+qx^2$) when the constant term is a square; develops a bootstrap from any known solution; warns that each operation yields only one new $x$, and many formulas admit only a finite number of solutions.
 
-**Sources**: chapter-2.0.8.pdf
+**Sources**: chapter-2.0.8
 
 **Last updated**: 2026-05-09
 
@@ -16,7 +16,7 @@ $$a+bx+cx^2+dx^3 = y^2$$
 
 has rational $y$. Three structural differences from the quadratic case in [[ch2.0.4-surd-rationalization]]:
 
-1. **No general solution**: the cubic radicand admits no parametric formula. Each application of the method gives only one new value of $x$. (source: chapter-2.0.8.pdf, §112)
+1. **No general solution**: the cubic radicand admits no parametric formula. Each application of the method gives only one new value of $x$. (source: chapter-2.0.8, §112)
 2. **Bootstrap is mandatory**: a starting solution must already be known, or be discovered by trial. (§113)
 3. **Some formulas admit only finitely many solutions** — unlike quadratic radicands, where one solution typically generates infinitely many. (§113)
 

@@ -2,7 +2,7 @@
 
 **Summary**: Presents Pell's iterative method for finding the minimal integer solution $(n, m)$ of $m^2 = an^2 + 1$ for any positive non-square $a$; proves the method always terminates; gives closed-form solutions when $a$ is near a perfect square; and tabulates results for $a = 2$ to $100$.
 
-**Sources**: chapter-2.0.7.pdf
+**Sources**: chapter-2.0.7
 
 **Last updated**: 2026-05-08
 
@@ -20,7 +20,7 @@ The equation is impossible if:
 - $a$ is negative (left side would exceed right for large $n$).
 - $a$ is a perfect square (then $an^2$ is a square, and no square increases by 1 to give another square in integers).
 
-For every **positive non-square** $a$, at least one integer solution exists. Euler attributes the method to **John Pell**, an English mathematician. (source: chapter-2.0.7.pdf, §97)
+For every **positive non-square** $a$, at least one integer solution exists. Euler attributes the method to **John Pell**, an English mathematician. (source: chapter-2.0.7, §97)
 
 ---
 
@@ -75,7 +75,7 @@ Back-substituting:
 | $n$ | $180$ |
 | $m$ | $649$ |
 
-Thus the minimal solution is $n = 180$, $m = 649$, and $13 \times 180^2 + 1 = 649^2$. (source: chapter-2.0.7.pdf, §105)
+Thus the minimal solution is $n = 180$, $m = 649$, and $13 \times 180^2 + 1 = 649^2$. (source: chapter-2.0.7, §105)
 
 ---
 
@@ -111,7 +111,7 @@ A selection from Euler's table ($a = 2$ to $100$, perfect squares omitted):
 | 12 | 2 | 7 | | 94 | 221064 | 2143295 |
 | 17 | 8 | 33 | | 97 | 6377352 | 62809633 |
 
-Notable: $a = 61$ requires an enormous $n = 226153980$. This is one of the most famous examples in number theory. (source: chapter-2.0.7.pdf, §106)
+Notable: $a = 61$ requires an enormous $n = 226153980$. This is one of the most famous examples in number theory. (source: chapter-2.0.7, §106)
 
 ---
 

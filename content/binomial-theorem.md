@@ -2,7 +2,7 @@
 
 **Summary**: The formula expressing $(a+b)^n$ as a sum of terms with binomial coefficients; valid for all integer $n$ as a finite sum and extended to fractional and negative $n$ as an infinite series.
 
-**Sources**: chapter-1.2.10.pdf, chapter-1.2.11.pdf, chapter-1.2.12.pdf, chapter-1.2.13.pdf
+**Sources**: chapter-1.2.10, chapter-1.2.11, chapter-1.2.12, chapter-1.2.13
 
 **Last updated**: 2026-04-29
 
@@ -22,9 +22,9 @@ $$
 \binom{n}{k} = \frac{n(n-1)(n-2)\cdots(n-k+1)}{k!} = \frac{n!}{k!(n-k)!}
 $$
 
-Each term $\binom{n}{k}a^{n-k}b^k$ has exponents summing to $n$. The coefficients form row $n$ of [[pascal-triangle]]. (source: chapter-1.2.10.pdf)
+Each term $\binom{n}{k}a^{n-k}b^k$ has exponents summing to $n$. The coefficients form row $n$ of [[pascal-triangle]]. (source: chapter-1.2.10)
 
-For $(a-b)^n$, the same formula applies with the signs of odd-position terms negated. (source: chapter-1.2.10.pdf)
+For $(a-b)^n$, the same formula applies with the signs of odd-position terms negated. (source: chapter-1.2.10)
 
 ## Coefficient Formula (Euler's fractions)
 
@@ -34,11 +34,11 @@ Euler writes the coefficients of the $n$th power using the fraction sequence $\t
 - 2nd coefficient = $\tfrac{n}{1}$
 - $k$th coefficient = product of the first $k-1$ fractions
 
-This is numerically identical to $\binom{n}{k-1}$ and allows any coefficient to be computed without Pascal's triangle. (source: chapter-1.2.10.pdf)
+This is numerically identical to $\binom{n}{k-1}$ and allows any coefficient to be computed without Pascal's triangle. (source: chapter-1.2.10)
 
 ## Combinatorial Proof
 
-The coefficient $\binom{n}{k}$ counts the number of distinct orderings of $k$ copies of $b$ and $n-k$ copies of $a$, which equals $n!/\bigl(k!(n-k)!\bigr)$. Proved in [[ch1.2.11-transpositions-and-binomial-proof]]. (source: chapter-1.2.11.pdf)
+The coefficient $\binom{n}{k}$ counts the number of distinct orderings of $k$ copies of $b$ and $n-k$ copies of $a$, which equals $n!/\bigl(k!(n-k)!\bigr)$. Proved in [[ch1.2.11-transpositions-and-binomial-proof]]. (source: chapter-1.2.11)
 
 ## General Exponent (infinite series)
 
@@ -58,17 +58,17 @@ Key cases treated by Euler:
 | $-2$ | $1/(a+b)^2$ — natural-number coefficients | [[ch1.2.13-negative-powers-infinite-series]] |
 | $-3$ | $1/(a+b)^3$ — triangular numbers | [[ch1.2.13-negative-powers-infinite-series]] |
 
-(sources: chapter-1.2.12.pdf, chapter-1.2.13.pdf)
+(sources: chapter-1.2.12, chapter-1.2.13)
 
 ## Verification
 
-Setting $a=b=1$ gives $(1+1)^n = 2^n$, which must equal the sum of all coefficients in the expansion. Euler verifies this for rows 1–7 of the integer table. (source: chapter-1.2.10.pdf)
+Setting $a=b=1$ gives $(1+1)^n = 2^n$, which must equal the sum of all coefficients in the expansion. Euler verifies this for rows 1–7 of the integer table. (source: chapter-1.2.10)
 
-For the infinite-series cases, Euler verifies by multiplying the series back by the appropriate power of $(a+b)$ and checking that all intermediate terms cancel, leaving 1. (source: chapter-1.2.13.pdf)
+For the infinite-series cases, Euler verifies by multiplying the series back by the appropriate power of $(a+b)$ and checking that all intermediate terms cancel, leaving 1. (source: chapter-1.2.13)
 
 ## Historical Note
 
-Euler presents what is now called Newton's generalised binomial series, observing that the coefficient formula found for positive integers extends naturally to fractions and negatives. The convergence condition (that the ratio $b/a$ be small) is used implicitly through the iterative recentering procedure, but not stated as a formal criterion. (source: chapter-1.2.12.pdf)
+Euler presents what is now called Newton's generalised binomial series, observing that the coefficient formula found for positive integers extends naturally to fractions and negatives. The convergence condition (that the ratio $b/a$ be small) is used implicitly through the iterative recentering procedure, but not stated as a formal criterion. (source: chapter-1.2.12)
 
 ## Related pages
 

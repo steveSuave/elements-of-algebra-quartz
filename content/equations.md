@@ -2,7 +2,7 @@
 
 **Summary**: An equation is a formal statement of equality between two algebraic expressions; the central object of Section IV of *Elements of Algebra*, where Euler classifies equations by degree and establishes the transformation rules that preserve equality.
 
-**Sources**: raw/chapter-1.4.1.pdf, raw/chapter-1.4.2.pdf, raw/chapter-1.4.10.pdf, raw/chapter-1.4.11.pdf, raw/chapter-1.4.12.pdf, raw/chapter-1.4.13.pdf, raw/chapter-1.4.14.pdf, raw/chapter-1.4.15.pdf, raw/chapter-1.4.16.pdf
+**Sources**: chapter-1.4.1, chapter-1.4.2, chapter-1.4.10, chapter-1.4.11, chapter-1.4.12, chapter-1.4.13, chapter-1.4.14, chapter-1.4.15, chapter-1.4.16
 
 **Last updated**: 2026-05-03 (updated)
 
@@ -10,7 +10,7 @@
 
 ## Definition
 
-An equation consists of two parts — the **left-hand side** and the **right-hand side** — separated by the sign $=$, asserting that the two expressions have the same value. (source: chapter-1.4.1.pdf, §571)
+An equation consists of two parts — the **left-hand side** and the **right-hand side** — separated by the sign $=$, asserting that the two expressions have the same value. (source: chapter-1.4.1, §571)
 
 The standard goal is to deduce the value of an unknown quantity $x$ by systematically reducing the equation to the form $x = \text{known number}$.
 

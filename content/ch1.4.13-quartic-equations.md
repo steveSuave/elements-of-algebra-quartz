@@ -2,7 +2,7 @@
 
 **Summary**: Euler opens the treatment of quartics with pure and incomplete cases, extends Vieta's formulas and the rational root theorem to degree 4, introduces Descartes' sign rule, and handles two special families of symmetric-coefficient equations.
 
-**Sources**: raw/chapter-1.4.13.pdf
+**Sources**: chapter-1.4.13
 
 **Last updated**: 2026-05-03
 

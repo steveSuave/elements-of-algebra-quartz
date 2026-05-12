@@ -2,7 +2,7 @@
 
 **Summary**: The number of positive roots of a polynomial equals the number of sign changes between consecutive nonzero coefficients; the number of negative roots equals the number of consecutive same-sign pairs (successions).
 
-**Sources**: raw/chapter-1.4.11.pdf, raw/chapter-1.4.13.pdf
+**Sources**: chapter-1.4.11, chapter-1.4.13
 
 **Last updated**: 2026-05-03
 
@@ -15,7 +15,7 @@ For a polynomial equation written with all terms on one side, arranged by descen
 - **Positive roots**: count the number of times the sign changes from one term to the next (+ to − or − to +).
 - **Negative roots**: count the number of times the same sign is repeated consecutively (successions).
 
-The number of positive (resp. negative) real roots is *at most* equal to the count and has the same parity (they may be fewer by 2, 4, … because complex roots come in conjugate pairs). Euler states the rule without the parity caveat, treating the counts as exact (source: chapter-1.4.11.pdf, §725; chapter-1.4.13.pdf, §758).
+The number of positive (resp. negative) real roots is *at most* equal to the count and has the same parity (they may be fewer by 2, 4, … because complex roots come in conjugate pairs). Euler states the rule without the parity caveat, treating the counts as exact (source: chapter-1.4.11, §725; chapter-1.4.13, §758).
 
 ## Example: cubic (§725)
 

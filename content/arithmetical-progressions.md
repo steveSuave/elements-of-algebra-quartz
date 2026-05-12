@@ -2,7 +2,7 @@
 
 **Summary**: An arithmetical progression is a sequence of numbers with a constant common difference; four parameters (first term, last term, common difference, number of terms) fully characterize it, and the sum of any finite progression has a closed formula.
 
-**Sources**: chapter-1.3.2.pdf, chapter-1.3.3.pdf, chapter-1.3.4.pdf
+**Sources**: chapter-1.3.2, chapter-1.3.3, chapter-1.3.4
 
 **Last updated**: 2026-04-30
 

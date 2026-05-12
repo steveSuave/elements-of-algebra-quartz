@@ -2,7 +2,7 @@
 
 **Summary**: A quadratic residue modulo $d$ is a remainder that can arise when a perfect square is divided by $d$; Euler uses residue tables to prove that certain two-term formulas $at^2 + bu^2$ can never be perfect squares.
 
-**Sources**: chapter-2.0.5.pdf
+**Sources**: chapter-2.0.5
 
 **Last updated**: 2026-05-08
 

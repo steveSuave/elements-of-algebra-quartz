@@ -2,7 +2,7 @@
 
 **Summary**: The convergents of a continued fraction are the rational truncations $p_n/q_n$ at depth $n$. They are computed by a two-term recurrence, are automatically in lowest terms, alternate around the target value, and obey sharp error bounds — making them the canonical best rational approximations.
 
-**Sources**: additions-1.pdf
+**Sources**: additions-1
 
 **Last updated**: 2026-05-10
 

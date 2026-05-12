@@ -2,7 +2,7 @@
 
 **Summary**: A bilinear law $\mathbf X = \mathbf x \star \mathbf x'$ on the indeterminates of a [[norm-forms|norm form]] $N_f$ such that $N_f(\mathbf x) \cdot N_f(\mathbf x') = N_f(\mathbf X)$. For the quadratic form $x^2 + axy + by^2$ this is the [[brahmagupta-fibonacci-identity]]; for higher-degree norm forms Lagrange gives the explicit formulas in terms of the coefficients of the underlying polynomial.
 
-**Sources**: additions-9.pdf (Articles 89, 91), additions-7.pdf (Article 75 for the Pell composition).
+**Sources**: additions-9 (Articles 89, 91), additions-7 (Article 75 for the Pell composition).
 
 **Last updated**: 2026-05-10.
 
@@ -16,7 +16,7 @@ With $a = 0$ this is the classical [[brahmagupta-fibonacci-identity]]
 $$(x^2 + by^2)(x'^2 + by'^2) = (xx' - byy')^2 + b(xy' + yx')^2.$$
 Iterating the law gives the squaring formula
 $$\Phi(x,y)^2 = \Phi(x^2 - by^2,\ 2xy + ay^2)$$
-and, for general $m$, formulas via the recurrence $\alpha^k = A^{(k)}\alpha - B^{(k)}$ with $A^{(k+1)} = aA^{(k)} - bA^{(k-1)}$ (additions-9.pdf, Art. 90).
+and, for general $m$, formulas via the recurrence $\alpha^k = A^{(k)}\alpha - B^{(k)}$ with $A^{(k+1)} = aA^{(k)} - bA^{(k-1)}$ (additions-9, Art. 90).
 
 ## Pell composition
 
@@ -24,7 +24,7 @@ The quadratic composition specialises in two important ways:
 
 **Pell case** ($a = 0$, $b = -A$): for $\Phi(p,q) = p^2 - Aq^2$,
 $$(p^2 - Aq^2)(p'^2 - Aq'^2) = (pp' + Aqq')^2 - A(pq' + p'q)^2.$$
-This is the engine behind the Pell composition $t \pm u\sqrt A = (T \pm V\sqrt A)^m$ of additions-7.pdf, Art. 75: each multiplication of a unit-norm element by $T + V\sqrt A$ produces another unit-norm element.
+This is the engine behind the Pell composition $t \pm u\sqrt A = (T \pm V\sqrt A)^m$ of additions-7, Art. 75: each multiplication of a unit-norm element by $T + V\sqrt A$ produces another unit-norm element.
 
 **Cyclotomic case** ($a = -1$, $b = 1$): for $\Phi(x,y) = x^2 - xy + y^2$ (norm form of $\mathbb Z[\zeta_6]$).
 
@@ -49,7 +49,7 @@ Composition laws give a one-shot procedure to convert *one* solution of $N_f(\ma
 
 - The [[pell-equation]] solution generator: from $(t_1, u_1)$ with $t_1^2 - Au_1^2 = 1$, all $(t_m, u_m)$ are obtained by composition.
 - The infinite families of [[ch2.0.6-integer-solutions-quadratic-squares]]: seed solution composed with Pell solutions.
-- Lagrange's parametric solution of $X^3 + aX^2Y + bXY^2 + cY^3 = V^2$ (additions-9.pdf, Art. 92).
+- Lagrange's parametric solution of $X^3 + aX^2Y + bXY^2 + cY^3 = V^2$ (additions-9, Art. 92).
 
 ## Related pages
 

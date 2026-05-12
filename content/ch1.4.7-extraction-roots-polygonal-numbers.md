@@ -2,7 +2,7 @@
 
 **Summary**: Applies the quadratic formula to the inverse problem of polygonal numbers — given a polygonal number, find its root (side) — and derives root-formulas and integrality conditions for each polygonal class up to the general $n$-gon.
 
-**Sources**: raw/chapter-1.4.7.pdf
+**Sources**: chapter-1.4.7
 
 **Last updated**: 2026-05-03
 
@@ -14,7 +14,7 @@ In [[ch1.3.5-polygonal-numbers]] Euler established the formula for the $x$-th $n
 
 $$P(n,x) = \frac{(n-2)x^2 - (n-4)x}{2}$$
 
-Finding $x$ given $P$ amounts to solving a **quadratic equation**, which is why the topic reappears here (source: chapter-1.4.7.pdf, §657).
+Finding $x$ given $P$ amounts to solving a **quadratic equation**, which is why the topic reappears here (source: chapter-1.4.7, §657).
 
 ## Polygonal formulas as quadratics
 
@@ -40,7 +40,7 @@ Applying [[completing-the-square]] to each case:
 | Heptagon | $x = \dfrac{3 + \sqrt{40P+9}}{10}$ | $40P + 9$ must be a perfect square |
 | Octagon | $x = \dfrac{1 + \sqrt{3P+1}}{3}$ | $3P + 1$ must be a perfect square |
 
-(source: chapter-1.4.7.pdf, §659–667)
+(source: chapter-1.4.7, §659–667)
 
 **Key observation**: the triangular and hexagonal conditions are identical ($8P+1$ is a square), confirming that every hexagonal number is also a triangular number — though the roots differ.
 

@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange's theorem (Add. I, Arts. 12, 14, 16): every principal convergent $p_n/q_n$ of the continued fraction of $a$ is closer to $a$ than any other rational $m/n$ with $n \le q_n$. Convergents are therefore the *best possible* rational approximations to a given denominator size.
 
-**Sources**: additions-1.pdf, additions-2.pdf
+**Sources**: additions-1, additions-2
 
 **Last updated**: 2026-05-10
 

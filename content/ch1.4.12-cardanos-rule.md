@@ -2,7 +2,7 @@
 
 **Summary**: Derives the Cardan–Ferreo formula for solving the depressed cubic $x^3 = fx + g$, shows how to eliminate the $x^2$ term from a general cubic by a linear substitution, and applies both techniques with examples including the casus irreducibilis.
 
-**Sources**: raw/chapter-1.4.12.pdf
+**Sources**: chapter-1.4.12
 
 **Last updated**: 2026-05-03
 

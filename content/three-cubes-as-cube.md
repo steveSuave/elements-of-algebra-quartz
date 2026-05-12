@@ -2,7 +2,7 @@
 
 **Summary**: The Diophantine equation $x^3 + y^3 + z^3 = v^3$ admits an infinite parametric family of integer solutions, in stark contrast to $x^3 + y^3 = z^3$ (Fermat's Last Theorem at $n=3$, impossible). Euler's parametrization in [[ch2.0.15-questions-cubes]] §248 generates classics like $3^3+4^3+5^3=6^3$, $9^3 = 8^3 + 6^3 + 1^3$, and $14^3+17^3+7^3 = 20^3$ from four free integers $f, g, h, k$.
 
-**Sources**: chapter-2.0.15.pdf
+**Sources**: chapter-2.0.15
 
 **Last updated**: 2026-05-09
 

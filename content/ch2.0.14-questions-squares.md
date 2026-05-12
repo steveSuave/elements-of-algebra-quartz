@@ -2,7 +2,7 @@
 
 **Summary**: Seventeen worked Diophantine showcase problems that tie together every artifice introduced in Part II so far: rationalizing surds, bootstrap from a seed, residue-class impossibility, Pell composition, and infinite descent. The chapter is essentially a problem set rather than new theory, but two general theorems emerge — that $a+x$ and $a-x$ can be both squares only when $a$ is a sum of two squares, and that $p^2+q^2$ and $p^2+3q^2$ cannot both be squares.
 
-**Sources**: chapter-2.0.14.pdf
+**Sources**: chapter-2.0.14
 
 **Last updated**: 2026-05-09
 

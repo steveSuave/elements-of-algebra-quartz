@@ -2,7 +2,7 @@
 
 **Summary**: Completing the square transforms a mixt quadratic $x^2 + px = q$ into a perfect-square equation by adding $\tfrac{1}{4}p^2$ to both sides, yielding the quadratic formula and forming the basis for all of Euler's quadratic theory.
 
-**Sources**: raw/chapter-1.4.6.pdf
+**Sources**: chapter-1.4.6
 
 **Last updated**: 2026-05-03
 
@@ -10,7 +10,7 @@
 
 ## The technique
 
-Given the equation $x^2 + px = q$ (source: chapter-1.4.6.pdf, §640–641):
+Given the equation $x^2 + px = q$ (source: chapter-1.4.6, §640–641):
 
 1. Observe that $(x + \tfrac{1}{2}p)^2 = x^2 + px + \tfrac{1}{4}p^2$.
 2. Add $\tfrac{1}{4}p^2$ to both sides:

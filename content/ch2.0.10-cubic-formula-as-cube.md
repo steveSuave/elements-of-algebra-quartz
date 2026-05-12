@@ -2,7 +2,7 @@
 
 **Summary**: Treats the cube-root analog of the squaring problem — finding rational $x$ for which $a+bx+cx^2+dx^3$ is a perfect cube. Three subclasses by which end is a cube; bootstrap from a known seed; the famous Fermat-style impossibility for $1+x^3$ being a cube; an example showing how factorable formulas with a square factor admit a parametric cube transformation; a concluding sketch of the biquadrate problem.
 
-**Sources**: chapter-2.0.10.pdf
+**Sources**: chapter-2.0.10
 
 **Last updated**: 2026-05-09
 

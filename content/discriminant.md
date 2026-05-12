@@ -2,7 +2,7 @@
 
 **Summary**: The discriminant of a quadratic equation is the quantity under the square root in the quadratic formula; its sign determines whether the two roots are real and distinct, real and equal, or imaginary (impossible).
 
-**Sources**: raw/chapter-1.4.9.pdf
+**Sources**: chapter-1.4.9
 
 **Last updated**: 2026-05-03
 
@@ -14,7 +14,7 @@ For the quadratic $x^2 - ax + b = 0$, the solution is:
 
 $$x = \frac{a}{2} \pm \sqrt{\frac{a^2}{4} - b}$$
 
-The **discriminant** is $\Delta = \dfrac{a^2}{4} - b$ (equivalently $\Delta = a^2 - 4b$ for the unscaled form). Its sign controls the nature of the roots (source: chapter-1.4.9.pdf, §701).
+The **discriminant** is $\Delta = \dfrac{a^2}{4} - b$ (equivalently $\Delta = a^2 - 4b$ for the unscaled form). Its sign controls the nature of the roots (source: chapter-1.4.9, §701).
 
 ## Three cases
 

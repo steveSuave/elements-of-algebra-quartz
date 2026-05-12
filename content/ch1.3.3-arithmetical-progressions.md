@@ -2,7 +2,7 @@
 
 **Summary**: Euler formalizes arithmetical progressions and derives the four fundamental formulas linking first term, last term, common difference, and number of terms — any three of which determine the fourth.
 
-**Sources**: chapter-1.3.3.pdf
+**Sources**: chapter-1.3.3
 
 **Last updated**: 2026-04-30
 

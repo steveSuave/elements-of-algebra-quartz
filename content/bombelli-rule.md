@@ -2,7 +2,7 @@
 
 **Summary**: Bombelli's method (16th century) reduces any quartic equation to a cubic by expressing the quartic as a difference of two perfect squares; solving the auxiliary cubic then yields the four roots via two quadratics.
 
-**Sources**: raw/chapter-1.4.14.pdf
+**Sources**: chapter-1.4.14
 
 **Last updated**: 2026-05-03
 
@@ -22,7 +22,7 @@ Two quadratics, each giving two roots.
 
 ## The Auxiliary Cubic
 
-Matching coefficients of the squared form to the original quartic forces (source: chapter-1.4.14.pdf, §767):
+Matching coefficients of the squared form to the original quartic forces (source: chapter-1.4.14, §767):
 
 $$\boxed{8p^3 - 4bp^2 + (2ac - 8d)p - a^2d + 4bd - c^2 = 0}$$
 

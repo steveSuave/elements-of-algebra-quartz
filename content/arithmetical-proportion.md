@@ -2,7 +2,7 @@
 
 **Summary**: An arithmetical proportion is the equality of two differences; its central property is that the sum of the means equals the sum of the extremes, from which the fourth term can always be recovered.
 
-**Sources**: chapter-1.3.2.pdf
+**Sources**: chapter-1.3.2
 
 **Last updated**: 2026-04-30
 

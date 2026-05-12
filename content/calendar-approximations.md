@@ -2,7 +2,7 @@
 
 **Summary**: The Julian, Gregorian, and other intercalation rules approximate the ratio of the tropical year to one civil day. Expressing this ratio as a continued fraction (Add. I, Art. 20) and reading off its convergents yields all "best" intercalation rules — and lets one judge the Gregorian rule against alternatives.
 
-**Sources**: additions-1.pdf
+**Sources**: additions-1
 
 **Last updated**: 2026-05-10
 

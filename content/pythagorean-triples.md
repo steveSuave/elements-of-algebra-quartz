@@ -2,7 +2,7 @@
 
 **Summary**: Integer triples $(p,q,r)$ with $p^2+q^2=r^2$; Euler derives the general parametric formula $(2mn, n^2-m^2, n^2+m^2)$ as a byproduct of rationalizing $\sqrt{1+x^2}$.
 
-**Sources**: chapter-2.0.4.pdf
+**Sources**: chapter-2.0.4
 
 **Last updated**: 2026-05-05
 
@@ -30,7 +30,7 @@ which, after multiplying through by $(2mn)^2$, gives
 
 $$\boxed{(2mn)^2 + (n^2-m^2)^2 = (n^2+m^2)^2.}$$
 
-Taking $p=2mn$, $q=n^2-m^2$, $r=n^2+m^2$ with $m, n$ any integers ($n>m>0$) produces a Pythagorean triple. (source: chapter-2.0.4.pdf, §44)
+Taking $p=2mn$, $q=n^2-m^2$, $r=n^2+m^2$ with $m, n$ any integers ($n>m>0$) produces a Pythagorean triple. (source: chapter-2.0.4, §44)
 
 ## Selected Triples from the Formula
 

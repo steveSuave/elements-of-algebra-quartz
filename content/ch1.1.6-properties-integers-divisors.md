@@ -2,7 +2,7 @@
 
 **Summary**: Classifies integers into residue classes for each divisor, shows how all divisors of a number are derived from its prime factorisation, and includes a table of all divisors for integers 1–20.
 
-**Sources**: chapter-1.1.6.pdf
+**Sources**: chapter-1.1.6
 
 **Last updated**: 2026-04-24
 
@@ -19,15 +19,15 @@ For any divisor $n$, every integer falls into one of $n$ residue classes accordi
 | 4 | $4a$, $4a+1$, $4a+2$, $4a+3$ |
 | 5 | $5a$, $5a+1$, $5a+2$, $5a+3$, $5a+4$ |
 
-**Even numbers** take the form $2a$; **odd numbers** take the form $2a+1$ (source: chapter-1.1.6.pdf).
+**Even numbers** take the form $2a$; **odd numbers** take the form $2a+1$ (source: chapter-1.1.6).
 
 ## §63–65: Divisors from Prime Factorisation
 
-If $n = p \cdot q \cdot r \cdots$ (prime factors), then $n$ is divisible by every product formed from subsets of those primes. For $60 = 2 \times 2 \times 3 \times 5$, the divisors include $1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60$. The complete list of divisors is obtained by taking the prime factors one-by-one, two-by-two, three-by-three, etc. (source: chapter-1.1.6.pdf).
+If $n = p \cdot q \cdot r \cdots$ (prime factors), then $n$ is divisible by every product formed from subsets of those primes. For $60 = 2 \times 2 \times 3 \times 5$, the divisors include $1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60$. The complete list of divisors is obtained by taking the prime factors one-by-one, two-by-two, three-by-three, etc. (source: chapter-1.1.6).
 
 ## §66: Prime Numbers Revisited
 
-Every number is divisible by 1 and by itself. A number with **no other divisors** is prime. All others (composite numbers) have additional divisors (source: chapter-1.1.6.pdf).
+Every number is divisible by 1 and by itself. A number with **no other divisors** is prime. All others (composite numbers) have additional divisors (source: chapter-1.1.6).
 
 ## Table of Divisors (1–20)
 
@@ -54,11 +54,11 @@ Every number is divisible by 1 and by itself. A number with **no other divisors*
 | 19 | 1, 19 | 2 | P |
 | 20 | 1, 2, 4, 5, 10, 20 | 6 | |
 
-(source: chapter-1.1.6.pdf)
+(source: chapter-1.1.6)
 
 ## §67: Zero
 
-Zero is divisible by every number: $0 \div a = 0$ for all $a$, since $a \times 0 = 0$ (source: chapter-1.1.6.pdf).
+Zero is divisible by every number: $0 \div a = 0$ for all $a$, since $a \times 0 = 0$ (source: chapter-1.1.6).
 
 ## Related pages
 

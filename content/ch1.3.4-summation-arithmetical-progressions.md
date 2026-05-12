@@ -2,7 +2,7 @@
 
 **Summary**: Euler derives the formula for the sum of an arithmetical progression by pairing symmetric terms, and applies it to natural numbers, odd numbers, and a table of progressions starting at 1 with varying differences.
 
-**Sources**: chapter-1.3.4.pdf
+**Sources**: chapter-1.3.4
 
 **Last updated**: 2026-04-30
 

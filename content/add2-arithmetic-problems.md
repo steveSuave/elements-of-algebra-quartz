@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange's second Addition applies the continued-fraction theory of Chapter I to four Diophantine-minimum problems, culminating in the periodicity theorem for quadratic irrationals (Art. 34), the first rigorous proof that the Pell equation $p^2 - Kq^2 = 1$ is always solvable (Art. 37), and Euler's table of continued fractions for $\sqrt{N}$, $N \le 100$ (Art. 41).
 
-**Sources**: additions-2.pdf
+**Sources**: additions-2
 
 **Last updated**: 2026-05-10
 

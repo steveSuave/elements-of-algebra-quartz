@@ -2,7 +2,7 @@
 
 **Summary**: A system of linear equations is a collection of simultaneous first-degree equations in several unknowns; Euler develops the substitution and elimination methods, derives explicit formulas for the two-variable case, and introduces the auxiliary-sum trick to simplify complex systems.
 
-**Sources**: raw/chapter-1.4.4.pdf
+**Sources**: chapter-1.4.4
 
 **Last updated**: 2026-05-03
 
@@ -32,7 +32,7 @@ This yields a single equation in $y$, solved by the rules of [[ch1.4.2-resolutio
 
 $$y = \frac{ah - fc}{ag - bf}, \qquad x = \frac{cg - bh}{ag - bf}.$$
 
-These are the 2×2 case of Cramer's rule, derived here without any matrix or determinant language. (source: chapter-1.4.4.pdf, §608)
+These are the 2×2 case of Cramer's rule, derived here without any matrix or determinant language. (source: chapter-1.4.4, §608)
 
 ## Two-variable case — elimination by addition/subtraction (§611)
 

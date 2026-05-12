@@ -2,7 +2,7 @@
 
 **Summary**: Applies geometrical progressions and logarithms to compound interest, including annual additions or withdrawals, present value, and annuities.
 
-**Sources**: raw/chapter-1.3.13.pdf
+**Sources**: chapter-1.3.13
 
 **Last updated**: 2026-05-02
 

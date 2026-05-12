@@ -2,7 +2,7 @@
 
 **Summary**: Lagrange's fourth Addition treats general polynomial Diophantine equations of the form $a + bx + cy + dx^2 + exy + \cdots = 0$ in which $y$ appears at most to the first degree. Solving for $y$ and using a polynomial elimination of $x$ between numerator and denominator, one shows that the denominator must divide a fixed integer $A$ — so only finitely many candidate $x$-values exist, except in the special case of a constant denominator (where the residue-class machinery of Add. III applies).
 
-**Sources**: additions-4.pdf
+**Sources**: additions-4
 
 **Last updated**: 2026-05-10
 

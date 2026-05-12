@@ -2,7 +2,7 @@
 
 **Summary**: Resolves complete cubics $ax^3 \pm bx^2 \pm cx \pm d = 0$ using the factored form, Vieta's relations for three roots, the rational root theorem, a sign rule for positive/negative roots, and six worked word problems.
 
-**Sources**: raw/chapter-1.4.11.pdf
+**Sources**: chapter-1.4.11
 
 **Last updated**: 2026-05-03
 

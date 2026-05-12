@@ -2,7 +2,7 @@
 
 **Summary**: A quadratic equation is a polynomial equation of degree two; Euler classifies them as pure (no linear term) or mixt (complete), solves both by square-root extraction or completing the square, and establishes that every quadratic has exactly two roots.
 
-**Sources**: raw/chapter-1.4.5.pdf, raw/chapter-1.4.6.pdf, raw/chapter-1.4.9.pdf
+**Sources**: chapter-1.4.5, chapter-1.4.6, chapter-1.4.9
 
 **Last updated**: 2026-05-03
 
@@ -10,7 +10,7 @@
 
 ## Definition and general form
 
-An equation of the **second degree** contains $x^2$ as its highest power. After collecting like terms and bringing all terms to one side, every quadratic takes the form (source: chapter-1.4.5.pdf, §626):
+An equation of the **second degree** contains $x^2$ as its highest power. After collecting like terms and bringing all terms to one side, every quadratic takes the form (source: chapter-1.4.5, §626):
 
 $$ax^2 \pm bx \pm c = 0$$
 
