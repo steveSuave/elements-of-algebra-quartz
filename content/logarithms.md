@@ -10,7 +10,7 @@
 
 ## Definition
 
-For a fixed base \(a\), the logarithm of \(c\) is the exponent \(b\) such that:
+For a fixed base $a$, the logarithm of $c$ is the exponent $b$ such that:
 $$a^b = c.$$ 
 (source: chapter-1.1.21)
 
@@ -28,7 +28,7 @@ $$\log\left(\sqrt[n]{c}\right) = \frac{1}{n}\log c.$$
 
 ## Common Base-10 Tables
 
-Euler then specializes to base \(10\), so:
+Euler then specializes to base $10$, so:
 $$10^{\log c} = c.$$ 
 (source: chapter-1.1.22)
 

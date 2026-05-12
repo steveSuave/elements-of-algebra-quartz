@@ -18,9 +18,9 @@ $$\sqrt[3]{8}=2,\quad \sqrt[3]{27}=3,\quad \sqrt[3]{-27}=-3,\quad \sqrt[3]{\frac
 
 ## §160–163: Irrational Cube Roots
 
-When the proposed number is not a perfect cube, its cube root cannot be expressed by integers or fractions. Euler's example is \(43\), whose cube root lies between \(3\) and \(4\). (source: chapter-1.1.15)
+When the proposed number is not a perfect cube, its cube root cannot be expressed by integers or fractions. Euler's example is $43$, whose cube root lies between $3$ and $4$. (source: chapter-1.1.15)
 
-He therefore introduces the sign \(\sqrt[3]{\phantom{x}}\) to represent such quantities, and treats them as a distinct class of irrational numbers not reducible to square roots. (source: chapter-1.1.15)
+He therefore introduces the sign $\sqrt[3]{\phantom{x}}$ to represent such quantities, and treats them as a distinct class of irrational numbers not reducible to square roots. (source: chapter-1.1.15)
 
 ## §164–166: Arithmetic with Cube Roots
 

@@ -10,7 +10,7 @@
 
 ## Basic Notation
 
-Euler writes powers as \(a^2\), \(a^3\), \(a^4\), and in general \(a^n\), where \(n\) is the exponent. (source: chapter-1.1.16)
+Euler writes powers as $a^2$, $a^3$, $a^4$, and in general $a^n$, where $n$ is the exponent. (source: chapter-1.1.16)
 
 ## Foundational Laws
 
@@ -32,7 +32,7 @@ This makes radicals part of the same exponent system rather than a separate nota
 
 ## Connection to Logarithms
 
-Euler later defines logarithms precisely by asking for the unknown exponent in an expression of the form \(a^b = c\). (source: chapter-1.1.20, source: chapter-1.1.21)
+Euler later defines logarithms precisely by asking for the unknown exponent in an expression of the form $a^b = c$. (source: chapter-1.1.20, source: chapter-1.1.21)
 
 ## Related pages
 

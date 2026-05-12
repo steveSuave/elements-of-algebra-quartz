@@ -10,13 +10,13 @@
 
 ## Origin
 
-No real number squares to a negative quantity, so expressions like \(\sqrt{-1}\), \(\sqrt{-2}\), and \(\sqrt{-4}\) are called imaginary or impossible quantities. (source: chapter-1.1.13)
+No real number squares to a negative quantity, so expressions like $\sqrt{-1}$, $\sqrt{-2}$, and $\sqrt{-4}$ are called imaginary or impossible quantities. (source: chapter-1.1.13)
 
 More generally, Euler says that even roots of negative numbers are imaginary, while odd roots of negative numbers remain real and negative. (source: chapter-1.1.18)
 
-## Reduction to \(\sqrt{-1}\)
+## Reduction to $\sqrt{-1}$
 
-Euler reduces any square root of a negative quantity to a real factor times \(\sqrt{-1}\):
+Euler reduces any square root of a negative quantity to a real factor times $\sqrt{-1}$:
 $$\sqrt{-a} = \sqrt{a}\sqrt{-1}.$$ 
 (source: chapter-1.1.13)
 

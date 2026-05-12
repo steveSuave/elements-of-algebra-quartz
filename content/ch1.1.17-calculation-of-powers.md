@@ -10,23 +10,23 @@
 
 ## §180: Addition and Subtraction
 
-Different powers generally remain formal sums or differences, such as \(a^3 + a^2\) or \(a^5 - a^4\). Only like powers combine, for example:
+Different powers generally remain formal sums or differences, such as $a^3 + a^2$ or $a^5 - a^4$. Only like powers combine, for example:
 $$a^3 + a^3 = 2a^3.$$ 
 (source: chapter-1.1.17)
 
 ## §181–186: Multiplication and Division of Powers
 
-Multiplying a power by \(a\) increases its exponent by \(1\), multiplying by \(a^2\) increases it by \(2\), and so on. In general:
+Multiplying a power by $a$ increases its exponent by $1$, multiplying by $a^2$ increases it by $2$, and so on. In general:
 $$a^m \cdot a^n = a^{m+n}.$$ 
 (source: chapter-1.1.17)
 
-Euler applies the same rule to negative exponents, so \(a^{-1}\cdot a = a^0 = 1\). (source: chapter-1.1.17)
+Euler applies the same rule to negative exponents, so $a^{-1}\cdot a = a^0 = 1$. (source: chapter-1.1.17)
 
 Division subtracts exponents:
 $$\frac{a^m}{a^n} = a^{m-n}.$$ 
 (source: chapter-1.1.17)
 
-Thus \(\frac{a^6}{a^7} = a^{-1}\) and \(\frac{a^{-3}}{a^4} = a^{-7}\). (source: chapter-1.1.17)
+Thus $\frac{a^6}{a^7} = a^{-1}$ and $\frac{a^{-3}}{a^4} = a^{-7}$. (source: chapter-1.1.17)
 
 ## §187–188: Powers of Powers
 

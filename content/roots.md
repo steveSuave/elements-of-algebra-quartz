@@ -10,7 +10,7 @@
 
 ## General Idea
 
-The \(n\)th root of a number is the quantity whose \(n\)th power reproduces that number. Euler treats square roots and cube roots as special cases of this general pattern. (source: chapter-1.1.18)
+The $n$th root of a number is the quantity whose $n$th power reproduces that number. Euler treats square roots and cube roots as special cases of this general pattern. (source: chapter-1.1.18)
 
 ## Even and Odd Degrees
 

@@ -14,7 +14,7 @@ The cube root of a number is the quantity whose cube equals that number. (source
 
 ## Exact and Inexact Cases
 
-Perfect cubes such as \(8\), \(27\), and \(-125\) have exact cube roots \(2\), \(3\), and \(-5\). When the radicand is not a perfect cube, the result is irrational. (source: chapter-1.1.15)
+Perfect cubes such as $8$, $27$, and $-125$ have exact cube roots $2$, $3$, and $-5$. When the radicand is not a perfect cube, the result is irrational. (source: chapter-1.1.15)
 
 ## Operations
 
@@ -22,7 +22,7 @@ Euler treats cube roots with the same product and quotient logic used for square
 $$\sqrt[3]{a}\sqrt[3]{b} = \sqrt[3]{ab},\qquad \frac{\sqrt[3]{a}}{\sqrt[3]{b}} = \sqrt[3]{\frac{a}{b}}.$$ 
 (source: chapter-1.1.15)
 
-He also rewrites extracted cube factors outside the radical, as in \(\sqrt[3]{16} = 2\sqrt[3]{2}\). (source: chapter-1.1.15)
+He also rewrites extracted cube factors outside the radical, as in $\sqrt[3]{16} = 2\sqrt[3]{2}$. (source: chapter-1.1.15)
 
 ## Sign Rule
 

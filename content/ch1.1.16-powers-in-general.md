@@ -1,6 +1,6 @@
 # Chapter XVI – Of Powers in general
 
-**Summary**: Generalizes squares and cubes into the notion of powers, introduces exponent notation \(a^n\), and explains zero, negative, product, fraction, and negative-base exponents. (source: chapter-1.1.16)
+**Summary**: Generalizes squares and cubes into the notion of powers, introduces exponent notation $a^n$, and explains zero, negative, product, fraction, and negative-base exponents. (source: chapter-1.1.16)
 
 **Sources**: chapter-1.1.16
 
@@ -16,7 +16,7 @@ Euler then adopts exponent notation:
 $$a^2,\ a^3,\ a^4,\ \ldots,\ a^{100}.$$ 
 (source: chapter-1.1.16)
 
-The raised number is the exponent, and \(a^1\) is simply \(a\). Euler also describes the sequence \(a, a^2, a^3, \ldots\) as a geometrical progression. (source: chapter-1.1.16)
+The raised number is the exponent, and $a^1$ is simply $a$. Euler also describes the sequence $a, a^2, a^3, \ldots$ as a geometrical progression. (source: chapter-1.1.16)
 
 ## §175–177: Zero and Negative Exponents
 
@@ -34,7 +34,7 @@ The powers of a product and of a fraction are formed factorwise:
 $$\left(ab\right)^n = a^n b^n,\qquad \left(\frac{a}{b}\right)^n = \frac{a^n}{b^n}.$$ 
 (source: chapter-1.1.16)
 
-For a negative base \(-a\), the signs alternate:
+For a negative base $-a$, the signs alternate:
 $$(-a)^1=-a,\quad (-a)^2=+a^2,\quad (-a)^3=-a^3,\quad (-a)^4=+a^4.$$ 
 (source: chapter-1.1.16)
 

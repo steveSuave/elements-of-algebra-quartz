@@ -10,7 +10,7 @@
 
 ## Origin
 
-Euler first introduces irrational numbers when discussing square roots of non-squares such as \(\sqrt{12}\). He later extends the same idea to cube roots and higher roots when the radicand is not an exact power of the required order. (source: chapter-1.1.12, source: chapter-1.1.15, source: chapter-1.1.18)
+Euler first introduces irrational numbers when discussing square roots of non-squares such as $\sqrt{12}$. He later extends the same idea to cube roots and higher roots when the radicand is not an exact power of the required order. (source: chapter-1.1.12, source: chapter-1.1.15, source: chapter-1.1.18)
 
 ## Character
 
@@ -20,7 +20,7 @@ He also calls them surd quantities or incommensurables. (source: chapter-1.1.12)
 
 ## Notation
 
-Irrational roots may be written either with radicals such as \(\sqrt{a}\), \(\sqrt[3]{a}\), and \(\sqrt[4]{a}\), or with fractional exponents such as \(a^{1/2}\), \(a^{1/3}\), and \(a^{1/4}\). (source: chapter-1.1.12, source: chapter-1.1.19)
+Irrational roots may be written either with radicals such as $\sqrt{a}$, $\sqrt[3]{a}$, and $\sqrt[4]{a}$, or with fractional exponents such as $a^{1/2}$, $a^{1/3}$, and $a^{1/4}$. (source: chapter-1.1.12, source: chapter-1.1.19)
 
 ## Operations
 

@@ -10,7 +10,7 @@
 
 ## §282–284: Representation and Simple Divisors
 
-Euler represents division either as a fraction or with the division sign, for example \((a+b) \div (c+d)\). (source: chapter-1.2.4)
+Euler represents division either as a fraction or with the division sign, for example $(a+b) \div (c+d)$. (source: chapter-1.2.4)
 
 When the divisor is simple, each term of the dividend is divided separately:
 $$
@@ -18,7 +18,7 @@ $$
 $$
 (source: chapter-1.2.4)
 
-If a term is not exactly divisible, that part remains fractional, so dividing \(a+b\) by \(a\) gives
+If a term is not exactly divisible, that part remains fractional, so dividing $a+b$ by $a$ gives
 $$
 \frac{a+b}{a}=1+\frac{b}{a}.
 $$

@@ -14,11 +14,11 @@ A square root of a number is any quantity whose square equals that number. Every
 
 ## Perfect Squares
 
-If the number is a perfect square, the root is rational and can be read off directly, as with \(\sqrt{196} = 14\). Fractions and mixed numbers are treated by reducing them to square numerators and denominators. (source: chapter-1.1.12)
+If the number is a perfect square, the root is rational and can be read off directly, as with $\sqrt{196} = 14$. Fractions and mixed numbers are treated by reducing them to square numerators and denominators. (source: chapter-1.1.12)
 
 ## Non-square Numbers
 
-If the radicand is not a perfect square, the root is still determinate but cannot be expressed by integers or fractions. Euler uses \(\sqrt{12}\) as his main example. (source: chapter-1.1.12)
+If the radicand is not a perfect square, the root is still determinate but cannot be expressed by integers or fractions. Euler uses $\sqrt{12}$ as his main example. (source: chapter-1.1.12)
 
 These quantities are irrational, also called surds or incommensurables. (source: chapter-1.1.12)
 

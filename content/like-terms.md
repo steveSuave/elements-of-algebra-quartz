@@ -20,7 +20,7 @@ $$
 
 ## Limits of Reduction
 
-Terms that differ in their literal part cannot be combined into a single term. Euler gives examples such as \(2a^2+3a\) and \(2b^3-b^4\). (source: chapter-1.2.1)
+Terms that differ in their literal part cannot be combined into a single term. Euler gives examples such as $2a^2+3a$ and $2b^3-b^4$. (source: chapter-1.2.1)
 
 ## Use in Subtraction
 

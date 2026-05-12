@@ -54,7 +54,7 @@ $$
 $$
 (source: chapter-1.2.3)
 
-These identities become building blocks for larger factorizations, including one that yields \(a^6-b^6\). (source: chapter-1.2.3)
+These identities become building blocks for larger factorizations, including one that yields $a^6-b^6$. (source: chapter-1.2.3)
 
 ## Binomial Theorem (General Identity)
 

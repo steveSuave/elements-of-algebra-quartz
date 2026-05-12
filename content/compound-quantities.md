@@ -10,7 +10,7 @@
 
 ## Definition
 
-Expressions such as \(a-b+c\) and \(d-e+f\) are treated as single quantities even though they contain several terms. Euler encloses them in parentheses when he wants to show that the whole expression is being added, subtracted, multiplied, or divided. (source: chapter-1.2.1, source: chapter-1.2.2, source: chapter-1.2.3, source: chapter-1.2.4)
+Expressions such as $a-b+c$ and $d-e+f$ are treated as single quantities even though they contain several terms. Euler encloses them in parentheses when he wants to show that the whole expression is being added, subtracted, multiplied, or divided. (source: chapter-1.2.1, source: chapter-1.2.2, source: chapter-1.2.3, source: chapter-1.2.4)
 
 ## Basic Operations
 

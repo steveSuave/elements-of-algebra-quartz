@@ -10,7 +10,7 @@
 
 ## §256–260: Writing and Performing the Sum
 
-Euler represents the sum of compound expressions with parentheses, for example \((a+b+c) + (d+e+f)\). (source: chapter-1.2.1)
+Euler represents the sum of compound expressions with parentheses, for example $(a+b+c) + (d+e+f)$. (source: chapter-1.2.1)
 
 To perform the addition, he removes the parentheses and writes every term with its proper sign:
 $$
@@ -18,7 +18,7 @@ $$
 $$
 (source: chapter-1.2.1)
 
-The same rule applies when some terms are negative, so adding \(d-e-f\) to \(a-b+c\) gives
+The same rule applies when some terms are negative, so adding $d-e-f$ to $a-b+c$ gives
 $$
 a-b+c+d-e-f.
 $$
@@ -36,7 +36,7 @@ $$
 $$
 (source: chapter-1.2.1)
 
-Euler distinguishes these from unlike terms such as \(2a^2+3a\), which cannot be reduced to a single term. (source: chapter-1.2.1)
+Euler distinguishes these from unlike terms such as $2a^2+3a$, which cannot be reduced to a single term. (source: chapter-1.2.1)
 
 ## §262: Sum Plus Difference
 
